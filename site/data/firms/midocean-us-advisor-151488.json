@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "midocean-us-advisor-151488",
+ "name": "Midocean Us Advisor",
+ "legal_name": "Midocean Us Advisor",
+ "crd": "151488",
+ "sec_number": "801-70671",
+ "city": "New York",
+ "state": "NY",
+ "sec_aum_usd": 3700843000.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/151488",
+ "stories": [
+  {
+   "cluster_id": 1573,
+   "headline": "EIG's MidOcean Energy Acquires Strategic Shareholding in Santos, Expanding Long-Term Australian LNG Position",
+   "url": "https://www.prnewswire.com/news-releases/eigs-midocean-energy-acquires-strategic-shareholding-in-santos-expanding-long-term-australian-lng-position-302954604.html",
+   "category": "Energy & Utilities",
+   "last_published": "2026-12-01T22:50:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/eigs-midocean-energy-acquires-strategic-shareholding-in-santos-expanding-long-term-australian-lng-position-302954604.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

@@ -1,0 +1,72 @@
+{
+ "schema_version": 1,
+ "slug": "snider-financial-group-117392",
+ "name": "Snider Financial Group",
+ "legal_name": "Snider Retirement Strategies",
+ "crd": "117392",
+ "sec_number": "801-69025",
+ "city": "Bellevue",
+ "state": "WA",
+ "sec_aum_usd": 549695384.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/117392",
+ "stories": [
+  {
+   "cluster_id": 1521,
+   "headline": "Composition Wealth Acquires Snider Financial Group and Evexia Wealth, Adding $1 Billion in Client Assets",
+   "url": "https://www.prnewswire.com/news-releases/composition-wealth-acquires-snider-financial-group-and-evexia-wealth-adding-1-billion-in-client-assets-302952951.html",
+   "category": "Wealth Management & RIAs",
+   "last_published": "2026-11-30T20:46:24Z",
+   "outlet_count": 2,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/composition-wealth-acquires-snider-financial-group-and-evexia-wealth-adding-1-billion-in-client-assets-302952951.html"
+    },
+    {
+     "name": "WealthManagement.com",
+     "url": "https://www.wealthmanagement.com/ria-news/composition-wealth-acquires-two-rias-with-1-billion"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1521,
+   "date": "2026-11-30T19:12:00Z",
+   "headline": "Composition Wealth Acquires Snider Financial Group and Evexia Wealth, Adding $1 Billion in Client Assets",
+   "acquirer": {
+    "name": "Composition Wealth",
+    "slug": "composition-wealth-143483",
+    "crd": "143483"
+   },
+   "target": {
+    "name": "Snider Financial Group and Evexia Wealth",
+    "slug": "snider-financial-group-117392",
+    "crd": "117392"
+   },
+   "target_aum_usd": 549695384.0,
+   "target_aum_source": "sec",
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "raised by a matching press release (was: several targets in one headline)",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Wealth Management & RIAs"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/composition-wealth-acquires-snider-financial-group-and-evexia-wealth-adding-1-billion-in-client-assets-302952951.html"
+    },
+    {
+     "name": "WealthManagement.com",
+     "url": "https://www.wealthmanagement.com/ria-news/composition-wealth-acquires-two-rias-with-1-billion"
+    }
+   ],
+   "role": "target"
+  }
+ ]
+}

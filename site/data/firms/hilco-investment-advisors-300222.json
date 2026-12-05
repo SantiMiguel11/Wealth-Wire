@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "hilco-investment-advisors-300222",
+ "name": "Hilco Investment Advisors",
+ "legal_name": "Hilco Investment Advisors",
+ "crd": "300222",
+ "sec_number": "801-137203",
+ "city": "Northbrook",
+ "state": "IL",
+ "sec_aum_usd": 313086836.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/300222",
+ "stories": [
+  {
+   "cluster_id": 1645,
+   "headline": "Hilco Global Acquires Approximately 300 Forklifts and Fleet Vehicles, Bringing Multi-State Inventory to Market for Immediate Sale",
+   "url": "https://www.prnewswire.com/news-releases/hilco-global-acquires-approximately-300-forklifts-and-fleet-vehicles-bringing-multi-state-inventory-to-market-for-immediate-sale-302957620.html",
+   "category": "Energy & Utilities",
+   "last_published": "2026-12-04T15:15:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/hilco-global-acquires-approximately-300-forklifts-and-fleet-vehicles-bringing-multi-state-inventory-to-market-for-immediate-sale-302957620.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

@@ -1,0 +1,65 @@
+{
+ "schema_version": 1,
+ "slug": "axia-advisory-107571",
+ "name": "Axia Advisory",
+ "legal_name": "Axia Advisory",
+ "crd": "107571",
+ "sec_number": "801-42110",
+ "city": "Indianapolis",
+ "state": "IN",
+ "sec_aum_usd": 1878872773.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/107571",
+ "stories": [
+  {
+   "cluster_id": 1532,
+   "headline": "Axia to buy Plaza Retail REIT for C$5.42/trust unit in cash",
+   "url": "https://seekingalpha.com/news/4677277-axia-to-buy-plaza-retail-reit-for-c542trust-unit-in-cash?source=feed_tag_m_a",
+   "category": "Consumer & Retail",
+   "last_published": "2026-11-30T13:30:16Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4677277-axia-to-buy-plaza-retail-reit-for-c542trust-unit-in-cash?source=feed_tag_m_a"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1532,
+   "date": "2026-11-30T13:30:16Z",
+   "headline": "Axia to buy Plaza Retail REIT for C$5.42/trust unit in cash",
+   "acquirer": {
+    "name": "Axia",
+    "slug": "axia-advisory-107571",
+    "crd": "107571"
+   },
+   "target": {
+    "name": "Plaza Retail REIT",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Consumer & Retail",
+    "Real Estate"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4677277-axia-to-buy-plaza-retail-reit-for-c542trust-unit-in-cash?source=feed_tag_m_a"
+    }
+   ],
+   "role": "acquirer"
+  }
+ ]
+}

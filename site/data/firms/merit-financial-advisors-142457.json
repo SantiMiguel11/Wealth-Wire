@@ -1,0 +1,72 @@
+{
+ "schema_version": 1,
+ "slug": "merit-financial-advisors-142457",
+ "name": "Merit Financial Advisors",
+ "legal_name": "Merit Financial Group",
+ "crd": "142457",
+ "sec_number": "801-67462",
+ "city": "Alpharetta",
+ "state": "GA",
+ "sec_aum_usd": 23875298692.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/142457",
+ "stories": [
+  {
+   "cluster_id": 1539,
+   "headline": "Merit Acquires $930M RIA, Establishes San Francisco Beachhead",
+   "url": "https://www.wealthmanagement.com/ria-news/-34b-merit-acquires-to-land-first-san-francisco-office-with-930m-ria",
+   "category": "Wealth Management & RIAs",
+   "last_published": "2026-11-30T17:11:01Z",
+   "outlet_count": 2,
+   "sources": [
+    {
+     "name": "WealthManagement.com",
+     "url": "https://www.wealthmanagement.com/ria-news/-34b-merit-acquires-to-land-first-san-francisco-office-with-930m-ria"
+    },
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/ria-news/merit-financial-buys-930m-san-francisco-ria-in-first-bay-area-deal/269240"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1539,
+   "date": "2026-11-30T15:17:12Z",
+   "headline": "Merit Acquires $930M RIA, Establishes San Francisco Beachhead",
+   "acquirer": {
+    "name": "Merit",
+    "slug": "merit-financial-advisors-142457",
+    "crd": "142457"
+   },
+   "target": {
+    "name": "Its Way",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Wealth Management & RIAs"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "WealthManagement.com",
+     "url": "https://www.wealthmanagement.com/ria-news/-34b-merit-acquires-to-land-first-san-francisco-office-with-930m-ria"
+    },
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/ria-news/merit-financial-buys-930m-san-francisco-ria-in-first-bay-area-deal/269240"
+    }
+   ],
+   "role": "acquirer"
+  }
+ ]
+}

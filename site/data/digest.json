@@ -1,0 +1,297 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T08:57:23Z",
+ "ai": false,
+ "opener": null,
+ "items": [
+  {
+   "cluster_id": 1641,
+   "headline": "Bank First Corporation Announces Completion of Acquisition of PSB Holdings, Inc.",
+   "url": "https://www.prnewswire.com/news-releases/bank-first-corporation-announces-completion-of-acquisition-of-psb-holdings-inc-302958283.html",
+   "category": "Banking",
+   "industries": [
+    "Banking"
+   ],
+   "deal": {
+    "acquirer": "First Corporation",
+    "target": "PSB Holdings",
+    "type": "acquisition",
+    "stage": "completed",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/bank-first-corporation-announces-completion-of-acquisition-of-psb-holdings-inc-302958283.html"
+    }
+   ],
+   "firms": [],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1642,
+   "headline": "Poetic Acquires Aneta, Builder of a State-of-the-Art Harness for Multiday Deep Research",
+   "url": "https://www.prnewswire.com/news-releases/poetic-acquires-aneta-builder-of-a-state-of-the-art-harness-for-multiday-deep-research-302958206.html",
+   "category": "Other",
+   "industries": [
+    "Other"
+   ],
+   "deal": {
+    "acquirer": "Poetic",
+    "target": "Aneta",
+    "type": "acquisition",
+    "stage": "announced",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/poetic-acquires-aneta-builder-of-a-state-of-the-art-harness-for-multiday-deep-research-302958206.html"
+    }
+   ],
+   "firms": [
+    {
+     "name": "Poetic Group",
+     "slug": "poetic-group-293886"
+    }
+   ],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1643,
+   "headline": "Tetragon Financial Group Limited Announcement of Final Results of Tender Offer to Purchase Tetragon Non-Voting Shares",
+   "url": "https://www.prnewswire.com/news-releases/tetragon-financial-group-limited-announcement-of-final-results-of-tender-offer-to-purchase-tetragon-non-voting-shares-302958163.html",
+   "category": "Fintech & Payments",
+   "industries": [
+    "Fintech & Payments"
+   ],
+   "deal": {
+    "acquirer": null,
+    "target": "Tetragon Non-Voting Shares",
+    "type": "acquisition",
+    "stage": "bid",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/tetragon-financial-group-limited-announcement-of-final-results-of-tender-offer-to-purchase-tetragon-non-voting-shares-302958163.html"
+    }
+   ],
+   "firms": [
+    {
+     "name": "Tetragon Financial Management",
+     "slug": "tetragon-financial-management-156041"
+    }
+   ],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1644,
+   "headline": "MatHolding Signs Agreement with Orbia to Acquire Netafim, the Global Precision Irrigation Leader",
+   "url": "https://www.prnewswire.com/news-releases/matholding-signs-agreement-with-orbia-to-acquire-netafim-the-global-precision-irrigation-leader-302958155.html",
+   "category": "Industrials",
+   "industries": [
+    "Industrials"
+   ],
+   "deal": {
+    "acquirer": "MatHolding Signs Agreement",
+    "target": "Netafim",
+    "type": "acquisition",
+    "stage": "announced",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/matholding-signs-agreement-with-orbia-to-acquire-netafim-the-global-precision-irrigation-leader-302958155.html"
+    }
+   ],
+   "firms": [
+    {
+     "name": "Tikehau Capital",
+     "slug": null
+    }
+   ],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1645,
+   "headline": "Hilco Global Acquires Approximately 300 Forklifts and Fleet Vehicles, Bringing Multi-State Inventory to Market for Immediate Sale",
+   "url": "https://www.prnewswire.com/news-releases/hilco-global-acquires-approximately-300-forklifts-and-fleet-vehicles-bringing-multi-state-inventory-to-market-for-immediate-sale-302957620.html",
+   "category": "Energy & Utilities",
+   "industries": [
+    "Energy & Utilities",
+    "Industrials"
+   ],
+   "deal": {
+    "acquirer": "Hilco Global",
+    "target": "Approximately 300 Forklifts and Fleet Vehicles",
+    "type": "acquisition",
+    "stage": "announced",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/hilco-global-acquires-approximately-300-forklifts-and-fleet-vehicles-bringing-multi-state-inventory-to-market-for-immediate-sale-302957620.html"
+    }
+   ],
+   "firms": [
+    {
+     "name": "Hilco Investment Advisors",
+     "slug": "hilco-investment-advisors-300222"
+    }
+   ],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1646,
+   "headline": "Omega Advisors Advises ZT Automotive on Landmark Acquisition of Five Jack Daniels Dealerships",
+   "url": "https://www.prnewswire.com/news-releases/omega-advisors-advises-zt-automotive-on-landmark-acquisition-of-five-jack-daniels-dealerships-302957566.html",
+   "category": "Industrials",
+   "industries": [
+    "Industrials"
+   ],
+   "deal": {
+    "acquirer": "Landmark",
+    "target": "Five Jack Daniels Dealerships",
+    "type": "acquisition",
+    "stage": "announced",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/omega-advisors-advises-zt-automotive-on-landmark-acquisition-of-five-jack-daniels-dealerships-302957566.html"
+    }
+   ],
+   "firms": [
+    {
+     "name": "Omega Advisors",
+     "slug": null
+    }
+   ],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1647,
+   "headline": "Yellow.ai and Bluerock Acquisition Corp. Advance Proposed Business Combination with Public Filing of Registration Statement on Form S-4",
+   "url": "https://www.prnewswire.com/news-releases/yellowai-and-bluerock-acquisition-corp-advance-proposed-business-combination-with-public-filing-of-registration-statement-on-form-s-4-302958001.html",
+   "category": "Technology",
+   "industries": [
+    "Technology"
+   ],
+   "deal": {
+    "acquirer": "Yellow.ai",
+    "target": "Bluerock Acquisition Corp. Advance Proposed Business",
+    "type": "merger",
+    "stage": "announced",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/yellowai-and-bluerock-acquisition-corp-advance-proposed-business-combination-with-public-filing-of-registration-statement-on-form-s-4-302958001.html"
+    }
+   ],
+   "firms": [
+    {
+     "name": "Bluerock Fund Advisor",
+     "slug": "bluerock-fund-advisor-165015"
+    }
+   ],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1648,
+   "headline": "Fabric Acquires PlushCare to Accelerate Its Physician-Led, AI-Native Care Model",
+   "url": "https://www.prnewswire.com/news-releases/fabric-acquires-plushcare-to-accelerate-its-physician-led-ai-native-care-model-302957678.html",
+   "category": "Healthcare & Life Sciences",
+   "industries": [
+    "Healthcare & Life Sciences",
+    "Technology"
+   ],
+   "deal": {
+    "acquirer": "Fabric",
+    "target": "PlushCare",
+    "type": "acquisition",
+    "stage": "announced",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/fabric-acquires-plushcare-to-accelerate-its-physician-led-ai-native-care-model-302957678.html"
+    }
+   ],
+   "firms": [],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1649,
+   "headline": "Talentech acquires Jobylon to strengthen its enterprise offering and accelerate growth in the Nordics and Benelux",
+   "url": "https://www.prnewswire.com/news-releases/talentech-acquires-jobylon-to-strengthen-its-enterprise-offering-and-accelerate-growth-in-the-nordics-and-benelux-302957966.html",
+   "category": "Other",
+   "industries": [
+    "Other"
+   ],
+   "deal": {
+    "acquirer": "Talentech",
+    "target": "Jobylon",
+    "type": "acquisition",
+    "stage": "announced",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/talentech-acquires-jobylon-to-strengthen-its-enterprise-offering-and-accelerate-growth-in-the-nordics-and-benelux-302957966.html"
+    }
+   ],
+   "firms": [],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  }
+ ],
+ "more": [],
+ "window_start": "2026-12-04T08:57:23Z",
+ "last_good_digest": null,
+ "footer_note": "Summaries written with Claude from outlet headlines."
+}

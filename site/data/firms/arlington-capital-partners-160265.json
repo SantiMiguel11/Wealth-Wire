@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "arlington-capital-partners-160265",
+ "name": "Arlington Capital Partners",
+ "legal_name": "Arlington Management Employees",
+ "crd": "160265",
+ "sec_number": "801-73842",
+ "city": "Bethesda",
+ "state": "MD",
+ "sec_aum_usd": 18194604408.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/160265",
+ "stories": [
+  {
+   "cluster_id": 1596,
+   "headline": "Quantum Sky Acquires Sprezzatura to Strengthen AI and DevSecOps Capabilities for VA Customers",
+   "url": "https://www.prnewswire.com/news-releases/quantum-sky-acquires-sprezzatura-to-strengthen-ai-and-devsecops-capabilities-for-va-customers-302955004.html",
+   "category": "Technology",
+   "last_published": "2026-12-02T14:05:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/quantum-sky-acquires-sprezzatura-to-strengthen-ai-and-devsecops-capabilities-for-va-customers-302955004.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

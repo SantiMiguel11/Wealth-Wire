@@ -1,0 +1,112 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-05T08:57:23Z",
+ "days": 7,
+ "firms": [
+  {
+   "name": "Mercer Advisors Private Asset Management",
+   "slug": "mercer-advisors-private-asset-management-327830",
+   "crd": "327830",
+   "verified": true,
+   "stories": 2
+  },
+  {
+   "name": "Altruist",
+   "slug": "altruist-299398",
+   "crd": "299398",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Aprio Wealth Management",
+   "slug": "aprio-wealth-management-127333",
+   "crd": "127333",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Arcline Investment Management",
+   "slug": "arcline-investment-management-299352",
+   "crd": "299352",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Arixa Management",
+   "slug": "arixa-management-336603",
+   "crd": "336603",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Arlington Capital Partners",
+   "slug": "arlington-capital-partners-160265",
+   "crd": "160265",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Axia Advisory",
+   "slug": "axia-advisory-107571",
+   "crd": "107571",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Blue Chip Financial Advisors",
+   "slug": "blue-chip-financial-advisors-119510",
+   "crd": "119510",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Blue Moon Capital Management",
+   "slug": "blue-moon-capital-management-311941",
+   "crd": "311941",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Bluerock Fund Advisor",
+   "slug": "bluerock-fund-advisor-165015",
+   "crd": "165015",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Carson Group Investing",
+   "slug": "carson-group-investing-291744",
+   "crd": "291744",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Clear Investment Research",
+   "slug": "clear-investment-research-172685",
+   "crd": "172685",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Composition Wealth",
+   "slug": "composition-wealth-143483",
+   "crd": "143483",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "East Coast Asset Management",
+   "slug": "east-coast-asset-management-147910",
+   "crd": "147910",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Edge Wealth Management",
+   "slug": "edge-wealth-management-142380",
+   "crd": "142380",
+   "verified": true,
+   "stories": 1
+  }
+ ]
+}

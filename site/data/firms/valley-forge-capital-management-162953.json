@@ -1,0 +1,38 @@
+{
+ "schema_version": 1,
+ "slug": "valley-forge-capital-management-162953",
+ "name": "Valley Forge Capital Management",
+ "legal_name": "Valley Forge Capital Management",
+ "crd": "162953",
+ "sec_number": "801-110956",
+ "city": "Miami",
+ "state": "FL",
+ "sec_aum_usd": 4447808128.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/162953",
+ "stories": [
+  {
+   "cluster_id": 1576,
+   "headline": "Vanguard Completes Acquisition of Altruist",
+   "url": "https://www.prnewswire.com/news-releases/vanguard-completes-acquisition-of-altruist-302954525.html",
+   "category": "Wealth Management & RIAs",
+   "last_published": "2026-12-04T14:43:52Z",
+   "outlet_count": 3,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/vanguard-completes-acquisition-of-altruist-302954525.html"
+    },
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/goria/custodian/vanguard-seals-altruist-deal-taking-direct-stake-in-ria-custody/269264"
+    },
+    {
+     "name": "WealthManagement.com",
+     "url": "https://www.wealthmanagement.com/financial-technology/vanguard-closes-46-billion-deal-for-altruist"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}
