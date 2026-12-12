@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "equinox-partners-investment-management-105885",
+ "name": "Equinox Partners Investment Management",
+ "legal_name": "Equinox Partners Investment Management",
+ "crd": "105885",
+ "sec_number": "801-28696",
+ "city": "Stamford",
+ "state": "CT",
+ "sec_aum_usd": 1413794925.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/105885",
+ "stories": [
+  {
+   "cluster_id": 1632,
+   "headline": "EQUINOX EXPANDS ITS LUXURY LIFESTYLE PORTFOLIO WITH THE ACQUISITION OF HEIMAT LOS ANGELES, NOW EQUINOX LA BREA",
+   "url": "https://www.prnewswire.com/news-releases/equinox-expands-its-luxury-lifestyle-portfolio-with-the-acquisition-of-heimat-los-angeles-now-equinox-la-brea-302957033.html",
+   "category": "Consumer & Retail",
+   "last_published": "2026-12-03T17:30:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/equinox-expands-its-luxury-lifestyle-portfolio-with-the-acquisition-of-heimat-los-angeles-now-equinox-la-brea-302957033.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

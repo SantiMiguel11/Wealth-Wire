@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "lone-view-capital-321209",
+ "name": "Lone View Capital",
+ "legal_name": "Lone View Capital Management",
+ "crd": "321209",
+ "sec_number": "801-125878",
+ "city": "Los Angeles",
+ "state": "CA",
+ "sec_aum_usd": 1593550916.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/321209",
+ "stories": [
+  {
+   "cluster_id": 1551,
+   "headline": "CargoSprint Acquires MyCartage, Bringing Best-in-Class AI-First Operating System to the Last Mile of International Air Cargo",
+   "url": "https://www.prnewswire.com/news-releases/cargosprint-acquires-mycartage-bringing-best-in-class-ai-first-operating-system-to-the-last-mile-of-international-air-cargo-302950949.html",
+   "category": "Technology",
+   "last_published": "2026-12-01T16:00:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/cargosprint-acquires-mycartage-bringing-best-in-class-ai-first-operating-system-to-the-last-mile-of-international-air-cargo-302950949.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

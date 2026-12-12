@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "clearwater-management-105307",
+ "name": "Clearwater Management",
+ "legal_name": "Clearwater Management",
+ "crd": "105307",
+ "sec_number": "801-29336",
+ "city": "St Paul",
+ "state": "MN",
+ "sec_aum_usd": 4681919861.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/105307",
+ "stories": [
+  {
+   "cluster_id": 1677,
+   "headline": "Nickolas Asset Management Acquires American Tool & Mold's Clearwater Tooling Facility, Plans $20 Million Investment",
+   "url": "https://www.prnewswire.com/news-releases/nickolas-asset-management-acquires-american-tool--molds-clearwater-tooling-facility-plans-20-million-investment-302960002.html",
+   "category": "Private Equity & Asset Management",
+   "last_published": "2026-12-08T14:00:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/nickolas-asset-management-acquires-american-tool--molds-clearwater-tooling-facility-plans-20-million-investment-302960002.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

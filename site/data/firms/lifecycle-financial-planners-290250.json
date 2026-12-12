@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "lifecycle-financial-planners-290250",
+ "name": "Lifecycle Financial Planners",
+ "legal_name": "Lifecycle Financial Planners",
+ "crd": "290250",
+ "sec_number": "801-112138",
+ "city": "Bloomfield Hills",
+ "state": "MI",
+ "sec_aum_usd": 671730432.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/290250",
+ "stories": [
+  {
+   "cluster_id": 1559,
+   "headline": "IT Supply Solutions and EDE Solutions Merge to Expand Nationwide IT Asset Disposition and IT Lifecycle Management Services",
+   "url": "https://www.prnewswire.com/news-releases/it-supply-solutions-and-ede-solutions-merge-to-expand-nationwide-it-asset-disposition-and-it-lifecycle-management-services-302952934.html",
+   "category": "Private Equity & Asset Management",
+   "last_published": "2026-12-01T13:15:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/it-supply-solutions-and-ede-solutions-merge-to-expand-nationwide-it-asset-disposition-and-it-lifecycle-management-services-302952934.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "samsung-asset-management-158319",
+ "name": "Samsung Asset Management",
+ "legal_name": "Samsung Asset Management",
+ "crd": "158319",
+ "sec_number": "801-73197",
+ "city": "Seoul",
+ "state": null,
+ "sec_aum_usd": 300817292631.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/158319",
+ "stories": [
+  {
+   "cluster_id": 1673,
+   "headline": "Modexus Solutions and Samsung Announce Definitive Agreement for Samsung to Acquire Modexus for $267.35 Per Share in Cash",
+   "url": "https://www.prnewswire.com/news-releases/modexus-solutions-and-samsung-announce-definitive-agreement-for-samsung-to-acquire-modexus-for-267-35-per-share-in-cash-302961163.html",
+   "category": "Technology",
+   "last_published": "2026-12-08T22:56:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/modexus-solutions-and-samsung-announce-definitive-agreement-for-samsung-to-acquire-modexus-for-267-35-per-share-in-cash-302961163.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

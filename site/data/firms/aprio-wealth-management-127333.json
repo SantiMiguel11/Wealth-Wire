@@ -1,0 +1,64 @@
+{
+ "schema_version": 1,
+ "slug": "aprio-wealth-management-127333",
+ "name": "Aprio Wealth Management",
+ "legal_name": "Aprio Wealth Management",
+ "crd": "127333",
+ "sec_number": "801-63326",
+ "city": "Atlanta",
+ "state": "GA",
+ "sec_aum_usd": 4154843929.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/127333",
+ "stories": [
+  {
+   "cluster_id": 1634,
+   "headline": "Aprio Acquires Firley, Moran, Freer & Eassa, Expanding Industry Capabilities and Entering Energy Market",
+   "url": "https://www.prnewswire.com/news-releases/aprio-acquires-firley-moran-freer--eassa-expanding-industry-capabilities-and-entering-energy-market-302957074.html",
+   "category": "Energy & Utilities",
+   "last_published": "2026-12-03T16:00:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/aprio-acquires-firley-moran-freer--eassa-expanding-industry-capabilities-and-entering-energy-market-302957074.html"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1634,
+   "date": "2026-12-03T16:00:00Z",
+   "headline": "Aprio Acquires Firley, Moran, Freer & Eassa, Expanding Industry Capabilities and Entering Energy Market",
+   "acquirer": {
+    "name": "Aprio",
+    "slug": "aprio-wealth-management-127333",
+    "crd": "127333"
+   },
+   "target": {
+    "name": "Firley",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Energy & Utilities"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/aprio-acquires-firley-moran-freer--eassa-expanding-industry-capabilities-and-entering-energy-market-302957074.html"
+    }
+   ],
+   "role": "acquirer"
+  }
+ ]
+}

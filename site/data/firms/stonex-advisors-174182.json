@@ -1,0 +1,64 @@
+{
+ "schema_version": 1,
+ "slug": "stonex-advisors-174182",
+ "name": "Stonex Advisors",
+ "legal_name": "Stonex Advisors",
+ "crd": "174182",
+ "sec_number": "801-80747",
+ "city": "Birmingham",
+ "state": "AL",
+ "sec_aum_usd": 5092884780.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/174182",
+ "stories": [
+  {
+   "cluster_id": 1579,
+   "headline": "StoneX expands in Australia with MST Financial acquisition",
+   "url": "https://seekingalpha.com/news/4678397-stonex-expands-in-australia-with-mst-financial-acquisition?source=feed_tag_m_a",
+   "category": "Other",
+   "last_published": "2026-12-01T22:16:43Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4678397-stonex-expands-in-australia-with-mst-financial-acquisition?source=feed_tag_m_a"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1579,
+   "date": "2026-12-01T22:16:43Z",
+   "headline": "StoneX expands in Australia with MST Financial acquisition",
+   "acquirer": {
+    "name": "StoneX",
+    "slug": "stonex-advisors-174182",
+    "crd": "174182"
+   },
+   "target": {
+    "name": "MST Financial",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Other"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4678397-stonex-expands-in-australia-with-mst-financial-acquisition?source=feed_tag_m_a"
+    }
+   ],
+   "role": "acquirer"
+  }
+ ]
+}

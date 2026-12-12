@@ -1,0 +1,112 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-12T15:32:27Z",
+ "days": 7,
+ "firms": [
+  {
+   "name": "Aam",
+   "slug": "aam-109875",
+   "crd": "109875",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Arcline Investment Management",
+   "slug": "arcline-investment-management-299352",
+   "crd": "299352",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Blackstone Management Partners",
+   "slug": "blackstone-management-partners-136979",
+   "crd": "136979",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Carlyle Group",
+   "slug": "carlyle-group-111128",
+   "crd": "111128",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Clearwater Management",
+   "slug": "clearwater-management-105307",
+   "crd": "105307",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Closed Loop Capital Management",
+   "slug": "closed-loop-capital-management-307079",
+   "crd": "307079",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Corient",
+   "slug": "corient-319448",
+   "crd": "319448",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Davidson Investment Advisors",
+   "slug": "davidson-investment-advisors-110552",
+   "crd": "110552",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Factorial Funds Management",
+   "slug": "factorial-funds-management-319107",
+   "crd": "319107",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Gallagher Fiduciary Advisors",
+   "slug": "gallagher-fiduciary-advisors-146509",
+   "crd": "146509",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Gemspring Capital Management",
+   "slug": "gemspring-capital-management-285081",
+   "crd": "285081",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Madison Investment Advisors",
+   "slug": "madison-investment-advisors-110297",
+   "crd": "110297",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Medallion Wealth Advisors",
+   "slug": "medallion-wealth-advisors-156064",
+   "crd": "156064",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "New State Capital Partners",
+   "slug": "new-state-capital-partners-170409",
+   "crd": "170409",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "North American Wealth Advisors",
+   "slug": "north-american-wealth-advisors-297057",
+   "crd": "297057",
+   "verified": true,
+   "stories": 1
+  }
+ ]
+}

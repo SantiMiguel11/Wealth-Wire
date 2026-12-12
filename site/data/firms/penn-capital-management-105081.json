@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "penn-capital-management-105081",
+ "name": "Penn Capital Management",
+ "legal_name": "Penn Capital Management",
+ "crd": "105081",
+ "sec_number": "801-31452",
+ "city": "Philadelphia",
+ "state": "PA",
+ "sec_aum_usd": 1939685119.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/105081",
+ "stories": [
+  {
+   "cluster_id": 1655,
+   "headline": "Arcline-Backed Continental Aerospace Technologies Acquires Penn Yan Aero",
+   "url": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-acquires-penn-yan-aero-302959306.html",
+   "category": "Technology",
+   "last_published": "2026-12-07T17:00:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-acquires-penn-yan-aero-302959306.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

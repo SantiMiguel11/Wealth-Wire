@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "davidson-investment-advisors-110552",
+ "name": "Davidson Investment Advisors",
+ "legal_name": "Davidson Investment Advisors",
+ "crd": "110552",
+ "sec_number": "801-10883",
+ "city": "Great Falls",
+ "state": "MT",
+ "sec_aum_usd": 5200170370.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/110552",
+ "stories": [
+  {
+   "cluster_id": 1684,
+   "headline": "D-Wave Quantum announces deal to acquire Davidson Technologies",
+   "url": "https://seekingalpha.com/news/4680271-d-wave-quantum-announces-deal-to-acquire-davidson-technologies?source=feed_tag_m_a",
+   "category": "Technology",
+   "last_published": "2026-12-08T12:10:02Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4680271-d-wave-quantum-announces-deal-to-acquire-davidson-technologies?source=feed_tag_m_a"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

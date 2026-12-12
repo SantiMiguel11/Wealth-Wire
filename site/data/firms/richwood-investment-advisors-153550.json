@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "richwood-investment-advisors-153550",
+ "name": "Richwood Investment Advisors",
+ "legal_name": "Richwood Investment Advisors",
+ "crd": "153550",
+ "sec_number": "801-121520",
+ "city": "Cincinnati",
+ "state": "OH",
+ "sec_aum_usd": 155072855.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/153550",
+ "stories": [
+  {
+   "cluster_id": 1586,
+   "headline": "Iwi Life and Medella Springs Merge to Form Richwood Life Sciences: Bringing Clinically Studied Natural Products to Doctors, Pharmacists, and Consumers",
+   "url": "https://www.prnewswire.com/news-releases/iwi-life-and-medella-springs-merge-to-form-richwood-life-sciences-bringing-clinically-studied-natural-products-to-doctors-pharmacists-and-consumers-302955814.html",
+   "category": "Healthcare & Life Sciences",
+   "last_published": "2026-12-02T18:44:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/iwi-life-and-medella-springs-merge-to-form-richwood-life-sciences-bringing-clinically-studied-natural-products-to-doctors-pharmacists-and-consumers-302955814.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

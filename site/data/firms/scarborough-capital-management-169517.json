@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "scarborough-capital-management-169517",
+ "name": "Scarborough Capital Management",
+ "legal_name": "Scarborough Advisors",
+ "crd": "169517",
+ "sec_number": "801-79006",
+ "city": "Annapolis",
+ "state": "MD",
+ "sec_aum_usd": 1643400502.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/169517",
+ "stories": [
+  {
+   "cluster_id": 1725,
+   "headline": "Scarborough Company Acquired by Jeremy Hans of ETL Fund as Founder Retires After 48 Years",
+   "url": "https://www.prnewswire.com/news-releases/scarborough-company-acquired-by-jeremy-hans-of-etl-fund-as-founder-retires-after-48-years-302964635.html",
+   "category": "Industrials",
+   "last_published": "2026-12-11T15:15:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/scarborough-company-acquired-by-jeremy-hans-of-etl-fund-as-founder-retires-after-48-years-302964635.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

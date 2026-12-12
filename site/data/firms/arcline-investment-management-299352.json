@@ -1,0 +1,44 @@
+{
+ "schema_version": 1,
+ "slug": "arcline-investment-management-299352",
+ "name": "Arcline Investment Management",
+ "legal_name": "Arcline Investment Management",
+ "crd": "299352",
+ "sec_number": "801-114531",
+ "city": "Nashville",
+ "state": "TN",
+ "sec_aum_usd": 26464957791.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/299352",
+ "stories": [
+  {
+   "cluster_id": 1655,
+   "headline": "Arcline-Backed Continental Aerospace Technologies Acquires Penn Yan Aero",
+   "url": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-acquires-penn-yan-aero-302959306.html",
+   "category": "Technology",
+   "last_published": "2026-12-07T17:00:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-acquires-penn-yan-aero-302959306.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1524,
+   "headline": "Arcline-Backed Continental Aerospace Technologies Acquires Western Skyways",
+   "url": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-acquires-western-skyways-302952734.html",
+   "category": "Technology",
+   "last_published": "2026-11-30T17:00:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-acquires-western-skyways-302952734.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

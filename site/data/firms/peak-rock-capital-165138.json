@@ -1,0 +1,65 @@
+{
+ "schema_version": 1,
+ "slug": "peak-rock-capital-165138",
+ "name": "Peak Rock Capital",
+ "legal_name": "Peak Rock Capital",
+ "crd": "165138",
+ "sec_number": "801-77089",
+ "city": "Austin",
+ "state": "TX",
+ "sec_aum_usd": 7275042023.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/165138",
+ "stories": [
+  {
+   "cluster_id": 1700,
+   "headline": "PEAK ROCK CAPITAL AFFILIATE COMPLETES ACQUISITION OF ACTION INDUSTRIES",
+   "url": "https://www.prnewswire.com/news-releases/peak-rock-capital-affiliate-completes-acquisition-of-action-industries-302961438.html",
+   "category": "Private Equity & Asset Management",
+   "last_published": "2026-12-09T13:00:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/peak-rock-capital-affiliate-completes-acquisition-of-action-industries-302961438.html"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1700,
+   "date": "2026-12-09T13:00:00Z",
+   "headline": "PEAK ROCK CAPITAL AFFILIATE COMPLETES ACQUISITION OF ACTION INDUSTRIES",
+   "acquirer": {
+    "name": "PEAK ROCK CAPITAL AFFILIATE",
+    "slug": "peak-rock-capital-165138",
+    "crd": "165138"
+   },
+   "target": {
+    "name": "ACTION INDUSTRIES",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "completed",
+   "value_usd": null,
+   "industries": [
+    "Private Equity & Asset Management",
+    "Industrials"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/peak-rock-capital-affiliate-completes-acquisition-of-action-industries-302961438.html"
+    }
+   ],
+   "role": "acquirer"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "bluerock-fund-advisor-165015",
+ "name": "Bluerock Fund Advisor",
+ "legal_name": "Bluerock Fund Advisor",
+ "crd": "165015",
+ "sec_number": "801-77049",
+ "city": "New York",
+ "state": "NY",
+ "sec_aum_usd": 3457809798.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/165015",
+ "stories": [
+  {
+   "cluster_id": 1647,
+   "headline": "Yellow.ai and Bluerock Acquisition Corp. Advance Proposed Business Combination with Public Filing of Registration Statement on Form S-4",
+   "url": "https://www.prnewswire.com/news-releases/yellowai-and-bluerock-acquisition-corp-advance-proposed-business-combination-with-public-filing-of-registration-statement-on-form-s-4-302958001.html",
+   "category": "Technology",
+   "last_published": "2026-12-04T13:40:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/yellowai-and-bluerock-acquisition-corp-advance-proposed-business-combination-with-public-filing-of-registration-statement-on-form-s-4-302958001.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

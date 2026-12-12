@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "strategic-wealth-management-group-125882",
+ "name": "Strategic Wealth Management Group",
+ "legal_name": "Strategic Advisors",
+ "crd": "125882",
+ "sec_number": "801-64228",
+ "city": "New York",
+ "state": "NY",
+ "sec_aum_usd": 832890818.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/125882",
+ "stories": [
+  {
+   "cluster_id": 1694,
+   "headline": "New State Capital Partners Acquires Access, Unlocking New Chapter of Growth",
+   "url": "https://www.prnewswire.com/news-releases/new-state-capital-partners-acquires-access-unlocking-new-chapter-of-growth-302962225.html",
+   "category": "Media & Telecom",
+   "last_published": "2026-12-09T17:15:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/new-state-capital-partners-acquires-access-unlocking-new-chapter-of-growth-302962225.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

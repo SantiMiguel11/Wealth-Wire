@@ -1,0 +1,64 @@
+{
+ "schema_version": 1,
+ "slug": "medallion-wealth-advisors-156064",
+ "name": "Medallion Wealth Advisors",
+ "legal_name": "Medallion Wealth Advisors",
+ "crd": "156064",
+ "sec_number": "801-116959",
+ "city": "Farmington",
+ "state": "CT",
+ "sec_aum_usd": 516929147.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/156064",
+ "stories": [
+  {
+   "cluster_id": 1699,
+   "headline": "Medallion Acquires A5 Healthcare, Launches a National Delegated Network",
+   "url": "https://www.prnewswire.com/news-releases/medallion-acquires-a5-healthcare-launches-a-national-delegated-network-302961190.html",
+   "category": "Healthcare & Life Sciences",
+   "last_published": "2026-12-09T13:10:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/medallion-acquires-a5-healthcare-launches-a-national-delegated-network-302961190.html"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1699,
+   "date": "2026-12-09T13:10:00Z",
+   "headline": "Medallion Acquires A5 Healthcare, Launches a National Delegated Network",
+   "acquirer": {
+    "name": "Medallion",
+    "slug": "medallion-wealth-advisors-156064",
+    "crd": "156064"
+   },
+   "target": {
+    "name": "A5 Healthcare",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Healthcare & Life Sciences"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/medallion-acquires-a5-healthcare-launches-a-national-delegated-network-302961190.html"
+    }
+   ],
+   "role": "acquirer"
+  }
+ ]
+}

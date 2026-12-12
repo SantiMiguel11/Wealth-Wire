@@ -1,0 +1,64 @@
+{
+ "schema_version": 1,
+ "slug": "new-state-capital-partners-170409",
+ "name": "New State Capital Partners",
+ "legal_name": "New State Capital Partners",
+ "crd": "170409",
+ "sec_number": "801-96312",
+ "city": "New Rochelle",
+ "state": "NY",
+ "sec_aum_usd": 1952880695.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/170409",
+ "stories": [
+  {
+   "cluster_id": 1694,
+   "headline": "New State Capital Partners Acquires Access, Unlocking New Chapter of Growth",
+   "url": "https://www.prnewswire.com/news-releases/new-state-capital-partners-acquires-access-unlocking-new-chapter-of-growth-302962225.html",
+   "category": "Media & Telecom",
+   "last_published": "2026-12-09T17:15:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/new-state-capital-partners-acquires-access-unlocking-new-chapter-of-growth-302962225.html"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1694,
+   "date": "2026-12-09T17:15:00Z",
+   "headline": "New State Capital Partners Acquires Access, Unlocking New Chapter of Growth",
+   "acquirer": {
+    "name": "New State Capital Partners",
+    "slug": "new-state-capital-partners-170409",
+    "crd": "170409"
+   },
+   "target": {
+    "name": "Access",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Media & Telecom"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/new-state-capital-partners-acquires-access-unlocking-new-chapter-of-growth-302962225.html"
+    }
+   ],
+   "role": "acquirer"
+  }
+ ]
+}

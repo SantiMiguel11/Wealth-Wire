@@ -1,0 +1,64 @@
+{
+ "schema_version": 1,
+ "slug": "factorial-funds-management-319107",
+ "name": "Factorial Funds Management",
+ "legal_name": "Factorial Funds Management",
+ "crd": "319107",
+ "sec_number": "801-134037",
+ "city": "San Francisco",
+ "state": "CA",
+ "sec_aum_usd": 967009419.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/319107",
+ "stories": [
+  {
+   "cluster_id": 1713,
+   "headline": "Factorial acquires Kenjo and Agyn to bring AI to German industry and launches the Factorial AI Lab",
+   "url": "https://www.prnewswire.com/news-releases/factorial-acquires-kenjo-and-agyn-to-bring-ai-to-german-industry-and-launches-the-factorial-ai-lab-302962441.html",
+   "category": "Technology",
+   "last_published": "2026-12-10T08:00:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/factorial-acquires-kenjo-and-agyn-to-bring-ai-to-german-industry-and-launches-the-factorial-ai-lab-302962441.html"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1713,
+   "date": "2026-12-10T08:00:00Z",
+   "headline": "Factorial acquires Kenjo and Agyn to bring AI to German industry and launches the Factorial AI Lab",
+   "acquirer": {
+    "name": "Factorial",
+    "slug": "factorial-funds-management-319107",
+    "crd": "319107"
+   },
+   "target": {
+    "name": "Kenjo and Agyn",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Technology"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/factorial-acquires-kenjo-and-agyn-to-bring-ai-to-german-industry-and-launches-the-factorial-ai-lab-302962441.html"
+    }
+   ],
+   "role": "acquirer"
+  }
+ ]
+}

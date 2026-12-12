@@ -1,0 +1,34 @@
+{
+ "schema_version": 1,
+ "slug": "round-rock-advisors-286007",
+ "name": "Round Rock Advisors",
+ "legal_name": "Round Rock Advisors",
+ "crd": "286007",
+ "sec_number": "801-108989",
+ "city": "Wilton",
+ "state": "CT",
+ "sec_aum_usd": 906658173.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/286007",
+ "stories": [
+  {
+   "cluster_id": 1594,
+   "headline": "Kofile Technologies, Inc. Acquires Neubus",
+   "url": "https://www.prnewswire.com/news-releases/kofile-technologies-inc-acquires-neubus-302954750.html",
+   "category": "Technology",
+   "last_published": "2026-12-03T22:24:13Z",
+   "outlet_count": 2,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/kofile-technologies-inc-acquires-neubus-302954750.html"
+    },
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4679378-peace-acquisition-to-merge-with-lumivance-technologies?source=feed_tag_m_a"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

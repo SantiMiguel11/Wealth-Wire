@@ -1,0 +1,78 @@
+{
+ "schema_version": 1,
+ "slug": "wealthspire-retirement-advisory-121254",
+ "name": "Wealthspire Retirement Advisory",
+ "legal_name": "Wealthspire Retirement",
+ "crd": "121254",
+ "sec_number": "801-66107",
+ "city": "Aliso Viejo",
+ "state": "CA",
+ "sec_aum_usd": 38609440509.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/121254",
+ "stories": [
+  {
+   "cluster_id": 1685,
+   "headline": "Wealthspire Adds to Family Office Push with $1.1B St. Clair Advisors",
+   "url": "https://www.wealthmanagement.com/ria-news/wealthspire-acquires-cleveland-family-office-st-clair",
+   "category": "Wealth Management & RIAs",
+   "last_published": "2026-12-08T14:27:43Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "WealthManagement.com",
+     "url": "https://www.wealthmanagement.com/ria-news/wealthspire-acquires-cleveland-family-office-st-clair"
+    }
+   ]
+  },
+  {
+   "cluster_id": 962,
+   "headline": "Wealthspire Division Acquires $1B Wealth Manager in London",
+   "url": "https://www.wealthmanagement.com/ria-news/ground-control-acquires-atlantic-swift-wealth-firm",
+   "category": "Wealth Management & RIAs",
+   "last_published": "2026-10-20T17:01:12Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "WealthManagement.com",
+     "url": "https://www.wealthmanagement.com/ria-news/ground-control-acquires-atlantic-swift-wealth-firm"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1685,
+   "date": "2026-12-08T14:27:43Z",
+   "headline": "Wealthspire Adds to Family Office Push with $1.1B St. Clair Advisors",
+   "acquirer": {
+    "name": "Wealthspire",
+    "slug": "wealthspire-retirement-advisory-121254",
+    "crd": "121254"
+   },
+   "target": {
+    "name": "St. Clair Advisors",
+    "slug": "st-clair-advisors-155064",
+    "crd": "155064"
+   },
+   "target_aum_usd": 1068014053.0,
+   "target_aum_source": "sec",
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Wealth Management & RIAs"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "WealthManagement.com",
+     "url": "https://www.wealthmanagement.com/ria-news/wealthspire-acquires-cleveland-family-office-st-clair"
+    }
+   ],
+   "role": "acquirer"
+  }
+ ]
+}

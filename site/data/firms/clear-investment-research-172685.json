@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "clear-investment-research-172685",
+ "name": "Clear Investment Research",
+ "legal_name": "Clear Investment Research",
+ "crd": "172685",
+ "sec_number": "801-80259",
+ "city": "Alpharetta",
+ "state": "GA",
+ "sec_aum_usd": 4191639011.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/172685",
+ "stories": [
+  {
+   "cluster_id": 1613,
+   "headline": "Clear Investment Group Acquires 398-Unit Multifamily Portfolio in Cincinnati",
+   "url": "https://www.prnewswire.com/news-releases/clear-investment-group-acquires-398-unit-multifamily-portfolio-in-cincinnati-302955794.html",
+   "category": "Real Estate",
+   "last_published": "2026-12-03T14:00:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/clear-investment-group-acquires-398-unit-multifamily-portfolio-in-cincinnati-302955794.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

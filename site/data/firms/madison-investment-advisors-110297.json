@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "madison-investment-advisors-110297",
+ "name": "Madison Investment Advisors",
+ "legal_name": "Madison Investment Advisors",
+ "crd": "110297",
+ "sec_number": "801-52751",
+ "city": "Madison",
+ "state": "WI",
+ "sec_aum_usd": 13839469496.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/110297",
+ "stories": [
+  {
+   "cluster_id": 1662,
+   "headline": "SL Green acquires 350 Madison Ave., gets $500M loan for Third Ave. project",
+   "url": "https://seekingalpha.com/news/4679900-sl-green-acquires-350-madison-ave-gets-500m-loan-for-third-ave-project?source=feed_tag_m_a",
+   "category": "Other",
+   "last_published": "2026-12-07T12:35:06Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4679900-sl-green-acquires-350-madison-ave-gets-500m-loan-for-third-ave-project?source=feed_tag_m_a"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": 1,
+ "slug": "moneco-advisors-171922",
+ "name": "Moneco Advisors",
+ "legal_name": "Moneco Advisors",
+ "crd": "171922",
+ "sec_number": "801-80027",
+ "city": "Fairfield",
+ "state": "CT",
+ "sec_aum_usd": 2279903376.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/171922",
+ "stories": [
+  {
+   "cluster_id": 1512,
+   "headline": "MDA SPACE COMPLETES ACQUISITION OF BLUE CANYON TECHNOLOGIES",
+   "url": "https://www.prnewswire.com/news-releases/mda-space-completes-acquisition-of-blue-canyon-technologies-302951817.html",
+   "category": "Wealth Management & RIAs",
+   "last_published": "2026-12-02T11:00:00Z",
+   "outlet_count": 2,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/mda-space-completes-acquisition-of-blue-canyon-technologies-302951817.html"
+    },
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/ria-news/moneco-advisors-adds-blue-chip-financial-in-its-fifth-deal-of-2026/269269"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

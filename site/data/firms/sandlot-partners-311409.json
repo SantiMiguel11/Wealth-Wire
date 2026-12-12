@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "sandlot-partners-311409",
+ "name": "Sandlot Partners",
+ "legal_name": "Sandlot Partners",
+ "crd": "311409",
+ "sec_number": "801-123545",
+ "city": "Orem",
+ "state": "UT",
+ "sec_aum_usd": 934473996.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/311409",
+ "stories": [
+  {
+   "cluster_id": 1701,
+   "headline": "Nu Skin surges after Sandlot-led group agrees to acquire for $320M",
+   "url": "https://seekingalpha.com/news/4680833-nu-skin-surges-after-sandlot-led-group-agrees-to-acquire-for-320m?source=feed_tag_m_a",
+   "category": "Other",
+   "last_published": "2026-12-09T15:28:46Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4680833-nu-skin-surges-after-sandlot-led-group-agrees-to-acquire-for-320m?source=feed_tag_m_a"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

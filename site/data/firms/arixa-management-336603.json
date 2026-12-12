@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "arixa-management-336603",
+ "name": "Arixa Management",
+ "legal_name": "Arixa Management",
+ "crd": "336603",
+ "sec_number": "801-132962",
+ "city": "Los Angeles",
+ "state": "CA",
+ "sec_aum_usd": 647890940.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/336603",
+ "stories": [
+  {
+   "cluster_id": 1587,
+   "headline": "Arixa Capital Acquires Boomerang Finance",
+   "url": "https://www.prnewswire.com/news-releases/arixa-capital-acquires-boomerang-finance-302955782.html",
+   "category": "Real Estate",
+   "last_published": "2026-12-02T18:08:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/arixa-capital-acquires-boomerang-finance-302955782.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

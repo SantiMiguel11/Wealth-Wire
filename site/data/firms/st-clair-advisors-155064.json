@@ -1,0 +1,64 @@
+{
+ "schema_version": 1,
+ "slug": "st-clair-advisors-155064",
+ "name": "ST. Clair Advisors",
+ "legal_name": "ST. Clair Advisors",
+ "crd": "155064",
+ "sec_number": "801-71857",
+ "city": "Mayfield Heights",
+ "state": "OH",
+ "sec_aum_usd": 1068014053.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/155064",
+ "stories": [
+  {
+   "cluster_id": 1685,
+   "headline": "Wealthspire Adds to Family Office Push with $1.1B St. Clair Advisors",
+   "url": "https://www.wealthmanagement.com/ria-news/wealthspire-acquires-cleveland-family-office-st-clair",
+   "category": "Wealth Management & RIAs",
+   "last_published": "2026-12-08T14:27:43Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "WealthManagement.com",
+     "url": "https://www.wealthmanagement.com/ria-news/wealthspire-acquires-cleveland-family-office-st-clair"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1685,
+   "date": "2026-12-08T14:27:43Z",
+   "headline": "Wealthspire Adds to Family Office Push with $1.1B St. Clair Advisors",
+   "acquirer": {
+    "name": "Wealthspire",
+    "slug": "wealthspire-retirement-advisory-121254",
+    "crd": "121254"
+   },
+   "target": {
+    "name": "St. Clair Advisors",
+    "slug": "st-clair-advisors-155064",
+    "crd": "155064"
+   },
+   "target_aum_usd": 1068014053.0,
+   "target_aum_source": "sec",
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Wealth Management & RIAs"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "WealthManagement.com",
+     "url": "https://www.wealthmanagement.com/ria-news/wealthspire-acquires-cleveland-family-office-st-clair"
+    }
+   ],
+   "role": "target"
+  }
+ ]
+}

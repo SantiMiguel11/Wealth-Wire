@@ -1,0 +1,373 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T15:32:27Z",
+ "ai": false,
+ "opener": null,
+ "items": [
+  {
+   "cluster_id": 1733,
+   "headline": "Arthur J. Gallagher & Co. Acquires Robins Row Insurance Holdings",
+   "url": "https://www.prnewswire.com/news-releases/arthur-j-gallagher--co-acquires-robins-row-insurance-holdings-302962420.html",
+   "category": "Insurance",
+   "industries": [
+    "Insurance",
+    "Consumer & Retail"
+   ],
+   "deal": {
+    "acquirer": "Arthur J. Gallagher & Co",
+    "target": "Robins Row Insurance Holdings",
+    "type": "acquisition",
+    "stage": "announced",
+    "value_usd": null
+   },
+   "outlet_count": 3,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/arthur-j-gallagher--co-acquires-robins-row-insurance-holdings-302962420.html"
+    },
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4681546-arthur-j-gallagher-co-buys-robins-row-insurance-holdings?source=feed_tag_m_a"
+    },
+    {
+     "name": "Reinsurance News",
+     "url": "https://www.reinsurancene.ws/gallagher-acquires-retail-insurance-broker-robins-row/"
+    }
+   ],
+   "firms": [
+    {
+     "name": "Gallagher Fiduciary Advisors",
+     "slug": "gallagher-fiduciary-advisors-146509"
+    }
+   ],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1738,
+   "headline": "Kaixin to acquire 83.17% of Shizong County Yida Natural Gas",
+   "url": "https://seekingalpha.com/news/4681856-kaixin-to-acquire-8317-of-shizong-county-yida-natural-gas?source=feed_tag_m_a",
+   "category": "Energy & Utilities",
+   "industries": [
+    "Energy & Utilities"
+   ],
+   "deal": {
+    "acquirer": "Kaixin",
+    "target": "Shizong County Yida Natural Gas",
+    "type": "acquisition",
+    "stage": "announced",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4681856-kaixin-to-acquire-8317-of-shizong-county-yida-natural-gas?source=feed_tag_m_a"
+    }
+   ],
+   "firms": [],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1739,
+   "headline": "Lego owner agrees to buy Legoland operator from Blackstone, CPPIB",
+   "url": "https://seekingalpha.com/news/4681785-lego-owner-agrees-to-buy-legoland-operator-from-blackstone-cppib?source=feed_tag_m_a",
+   "category": "Private Equity & Asset Management",
+   "industries": [
+    "Private Equity & Asset Management"
+   ],
+   "deal": {
+    "acquirer": null,
+    "target": "Legoland",
+    "type": "acquisition",
+    "stage": "announced",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4681785-lego-owner-agrees-to-buy-legoland-operator-from-blackstone-cppib?source=feed_tag_m_a"
+    }
+   ],
+   "firms": [
+    {
+     "name": "Blackstone Management Partners",
+     "slug": "blackstone-management-partners-136979"
+    }
+   ],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1725,
+   "headline": "Scarborough Company Acquired by Jeremy Hans of ETL Fund as Founder Retires After 48 Years",
+   "url": "https://www.prnewswire.com/news-releases/scarborough-company-acquired-by-jeremy-hans-of-etl-fund-as-founder-retires-after-48-years-302964635.html",
+   "category": "Industrials",
+   "industries": [
+    "Industrials"
+   ],
+   "deal": {
+    "acquirer": "Jeremy Hans of ETL Fund",
+    "target": "Scarborough Company",
+    "type": "acquisition",
+    "stage": "announced",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/scarborough-company-acquired-by-jeremy-hans-of-etl-fund-as-founder-retires-after-48-years-302964635.html"
+    }
+   ],
+   "firms": [
+    {
+     "name": "Scarborough Capital Management",
+     "slug": "scarborough-capital-management-169517"
+    }
+   ],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1726,
+   "headline": "Norton Packaging to Merge with M&M Industries",
+   "url": "https://www.prnewswire.com/news-releases/norton-packaging-to-merge-with-mm-industries-302964611.html",
+   "category": "Industrials",
+   "industries": [
+    "Industrials"
+   ],
+   "deal": {
+    "acquirer": "Norton Packaging",
+    "target": "M&M Industries",
+    "type": "merger",
+    "stage": "announced",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/norton-packaging-to-merge-with-mm-industries-302964611.html"
+    }
+   ],
+   "firms": [
+    {
+     "name": "Norton Capital Management",
+     "slug": "norton-capital-management-110398"
+    },
+    {
+     "name": "North American Wealth Advisors",
+     "slug": "north-american-wealth-advisors-297057"
+    }
+   ],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1728,
+   "headline": "Grupo ilao Acquires Seven Leading Insurance Brokers in Mexico, Becoming a Top 10 Broker in the Country",
+   "url": "https://www.prnewswire.com/news-releases/grupo-ilao-acquires-seven-leading-insurance-brokers-in-mexico-becoming-a-top-10-broker-in-the-country-302963982.html",
+   "category": "Insurance",
+   "industries": [
+    "Insurance"
+   ],
+   "deal": {
+    "acquirer": null,
+    "target": "Seven Leading Insurance Brokers",
+    "type": "acquisition",
+    "stage": "announced",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/grupo-ilao-acquires-seven-leading-insurance-brokers-in-mexico-becoming-a-top-10-broker-in-the-country-302963982.html"
+    }
+   ],
+   "firms": [],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1727,
+   "headline": "WJ Group acquires Stormtec and takes the Stormtec name across Canada",
+   "url": "https://www.prnewswire.com/news-releases/wj-group-acquires-stormtec-and-takes-the-stormtec-name-across-canada-302964092.html",
+   "category": "Industrials",
+   "industries": [
+    "Industrials"
+   ],
+   "deal": {
+    "acquirer": "WJ Group",
+    "target": "Stormtec",
+    "type": "acquisition",
+    "stage": "announced",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/wj-group-acquires-stormtec-and-takes-the-stormtec-name-across-canada-302964092.html"
+    }
+   ],
+   "firms": [
+    {
+     "name": "WJ Group",
+     "slug": null
+    },
+    {
+     "name": "Stormtec Water Management",
+     "slug": null
+    }
+   ],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1729,
+   "headline": "Sun Pharma Completes Acquisition of Organon, Creating a Top 25 Global Pharmaceutical Company",
+   "url": "https://www.prnewswire.com/news-releases/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company-302964592.html",
+   "category": "Healthcare & Life Sciences",
+   "industries": [
+    "Healthcare & Life Sciences"
+   ],
+   "deal": {
+    "acquirer": "Sun Pharma",
+    "target": "Organon",
+    "type": "acquisition",
+    "stage": "completed",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company-302964592.html"
+    }
+   ],
+   "firms": [],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1734,
+   "headline": "Agilysys to buy Kappture POS to broaden global sports and entertainment push",
+   "url": "https://seekingalpha.com/news/4681534-agilysys-to-buy-kappture-pos-to-broaden-global-sports-and-entertainment-push?source=feed_tag_m_a",
+   "category": "Media & Telecom",
+   "industries": [
+    "Media & Telecom"
+   ],
+   "deal": {
+    "acquirer": "Agilysys",
+    "target": "Kappture POS",
+    "type": "acquisition",
+    "stage": "announced",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4681534-agilysys-to-buy-kappture-pos-to-broaden-global-sports-and-entertainment-push?source=feed_tag_m_a"
+    }
+   ],
+   "firms": [],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1730,
+   "headline": "GenieRx Completes Acquisition of Omnicare",
+   "url": "https://www.prnewswire.com/news-releases/genierx-completes-acquisition-of-omnicare-302964095.html",
+   "category": "Private Equity & Asset Management",
+   "industries": [
+    "Private Equity & Asset Management",
+    "Healthcare & Life Sciences"
+   ],
+   "deal": {
+    "acquirer": "GenieRx",
+    "target": "Omnicare",
+    "type": "acquisition",
+    "stage": "completed",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/genierx-completes-acquisition-of-omnicare-302964095.html"
+    }
+   ],
+   "firms": [
+    {
+     "name": "GenieRx Holdings",
+     "slug": null
+    },
+    {
+     "name": "Milrose Capital",
+     "slug": null
+    }
+   ],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1731,
+   "headline": "OceanaGold Closes Acquisition of Ausgold",
+   "url": "https://www.prnewswire.com/news-releases/oceanagold-closes-acquisition-of-ausgold-885310828.html",
+   "category": "Other",
+   "industries": [
+    "Other"
+   ],
+   "deal": {
+    "acquirer": "OceanaGold",
+    "target": "Ausgold",
+    "type": "acquisition",
+    "stage": "completed",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/oceanagold-closes-acquisition-of-ausgold-885310828.html"
+    }
+   ],
+   "firms": [],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  }
+ ],
+ "more": [],
+ "window_start": "2026-12-11T15:32:27Z",
+ "last_good_digest": null,
+ "footer_note": "Summaries written with Claude from outlet headlines."
+}

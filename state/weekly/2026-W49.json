@@ -1,0 +1,3590 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-05T03:35:34Z",
+ "week": "2026-W49",
+ "start": "2026-11-30",
+ "end": "2026-12-04",
+ "deals": [
+  {
+   "cluster_id": 1641,
+   "date": "2026-12-04T21:10:00Z",
+   "headline": "Bank First Corporation Announces Completion of Acquisition of PSB Holdings, Inc.",
+   "acquirer": {
+    "name": "First Corporation",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "PSB Holdings",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "completed",
+   "value_usd": null,
+   "industries": [
+    "Banking"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/bank-first-corporation-announces-completion-of-acquisition-of-psb-holdings-inc-302958283.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1642,
+   "date": "2026-12-04T18:38:00Z",
+   "headline": "Poetic Acquires Aneta, Builder of a State-of-the-Art Harness for Multiday Deep Research",
+   "acquirer": {
+    "name": "Poetic",
+    "slug": "poetic-group-293886",
+    "crd": "293886"
+   },
+   "target": {
+    "name": "Aneta",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Other"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/poetic-acquires-aneta-builder-of-a-state-of-the-art-harness-for-multiday-deep-research-302958206.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1643,
+   "date": "2026-12-04T17:43:00Z",
+   "headline": "Tetragon Financial Group Limited Announcement of Final Results of Tender Offer to Purchase Tetragon Non-Voting Shares",
+   "acquirer": {
+    "name": null,
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Tetragon Non-Voting Shares",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "low",
+   "note": "acquirer not named in the headline",
+   "stage": "bid",
+   "value_usd": null,
+   "industries": [
+    "Fintech & Payments"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/tetragon-financial-group-limited-announcement-of-final-results-of-tender-offer-to-purchase-tetragon-non-voting-shares-302958163.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1644,
+   "date": "2026-12-04T17:35:00Z",
+   "headline": "MatHolding Signs Agreement with Orbia to Acquire Netafim, the Global Precision Irrigation Leader",
+   "acquirer": {
+    "name": "MatHolding Signs Agreement",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Netafim",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Industrials"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/matholding-signs-agreement-with-orbia-to-acquire-netafim-the-global-precision-irrigation-leader-302958155.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1645,
+   "date": "2026-12-04T15:15:00Z",
+   "headline": "Hilco Global Acquires Approximately 300 Forklifts and Fleet Vehicles, Bringing Multi-State Inventory to Market for Immediate Sale",
+   "acquirer": {
+    "name": "Hilco Global",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Approximately 300 Forklifts and Fleet Vehicles",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "raised by a matching press release (was: several targets in one headline)",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Energy & Utilities",
+    "Industrials"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/hilco-global-acquires-approximately-300-forklifts-and-fleet-vehicles-bringing-multi-state-inventory-to-market-for-immediate-sale-302957620.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1646,
+   "date": "2026-12-04T13:54:00Z",
+   "headline": "Omega Advisors Advises ZT Automotive on Landmark Acquisition of Five Jack Daniels Dealerships",
+   "acquirer": {
+    "name": "Landmark",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Five Jack Daniels Dealerships",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Industrials"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/omega-advisors-advises-zt-automotive-on-landmark-acquisition-of-five-jack-daniels-dealerships-302957566.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1647,
+   "date": "2026-12-04T13:40:00Z",
+   "headline": "Yellow.ai and Bluerock Acquisition Corp. Advance Proposed Business Combination with Public Filing of Registration Statement on Form S-4",
+   "acquirer": {
+    "name": "Yellow.ai",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Bluerock Acquisition Corp. Advance Proposed Business",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "merger",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Technology"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/yellowai-and-bluerock-acquisition-corp-advance-proposed-business-combination-with-public-filing-of-registration-statement-on-form-s-4-302958001.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1648,
+   "date": "2026-12-04T13:00:00Z",
+   "headline": "Fabric Acquires PlushCare to Accelerate Its Physician-Led, AI-Native Care Model",
+   "acquirer": {
+    "name": "Fabric",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "PlushCare",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Healthcare & Life Sciences",
+    "Technology"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/fabric-acquires-plushcare-to-accelerate-its-physician-led-ai-native-care-model-302957678.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1649,
+   "date": "2026-12-04T12:47:00Z",
+   "headline": "Talentech acquires Jobylon to strengthen its enterprise offering and accelerate growth in the Nordics and Benelux",
+   "acquirer": {
+    "name": "Talentech",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Jobylon",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Other"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/talentech-acquires-jobylon-to-strengthen-its-enterprise-offering-and-accelerate-growth-in-the-nordics-and-benelux-302957966.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1636,
+   "date": "2026-12-03T22:37:50Z",
+   "headline": "Nocopi Technologies acquires specialty chemical maker InTerraChem",
+   "acquirer": {
+    "name": "Nocopi Technologies",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "InTerraChem",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Technology",
+    "Industrials"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4679380-nocopi-technologies-acquires-specialty-chemical-maker-interrachem?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1631,
+   "date": "2026-12-03T21:53:00Z",
+   "headline": "OpenLink Partners Acquires Ohio Transparent Telecom and Digital Access Ohio",
+   "acquirer": {
+    "name": "OpenLink Partners",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Ohio Transparent Telecom and Digital Access Ohio",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "raised by a matching press release (was: several targets in one headline)",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Media & Telecom"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/openlink-partners-acquires-ohio-transparent-telecom-and-digital-access-ohio-302957376.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1632,
+   "date": "2026-12-03T17:30:00Z",
+   "headline": "EQUINOX EXPANDS ITS LUXURY LIFESTYLE PORTFOLIO WITH THE ACQUISITION OF HEIMAT LOS ANGELES, NOW EQUINOX LA BREA",
+   "acquirer": {
+    "name": "LIFESTYLE PORTFOLIO",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "HEIMAT LOS ANGELES",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Consumer & Retail"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/equinox-expands-its-luxury-lifestyle-portfolio-with-the-acquisition-of-heimat-los-angeles-now-equinox-la-brea-302957033.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1639,
+   "date": "2026-12-03T16:38:40Z",
+   "headline": "Nationwide Buys Lloyd’s Specialty Re/Insurer Dale Underwriting Partners",
+   "acquirer": {
+    "name": "Nationwide",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Dale Underwriting Partners",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Insurance"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/03/894407.htm"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1633,
+   "date": "2026-12-03T16:23:00Z",
+   "headline": "Greenix Pest Control Expands Massachusetts Presence Through Acquisition of Seaport Pest Solutions",
+   "acquirer": {
+    "name": "Expands Massachusetts Presence",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Seaport Pest Solutions",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Other"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/greenix-pest-control-expands-massachusetts-presence-through-acquisition-of-seaport-pest-solutions-302955350.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1635,
+   "date": "2026-12-03T16:00:00Z",
+   "headline": "Fullcast Acquires Zilliant and Unveils AI-Native Revenue Platform Strategy",
+   "acquirer": {
+    "name": "Fullcast",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Zilliant",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Technology"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/fullcast-acquires-zilliant-and-unveils-ai-native-revenue-platform-strategy-302956044.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1634,
+   "date": "2026-12-03T16:00:00Z",
+   "headline": "Aprio Acquires Firley, Moran, Freer & Eassa, Expanding Industry Capabilities and Entering Energy Market",
+   "acquirer": {
+    "name": "Aprio",
+    "slug": "aprio-wealth-management-127333",
+    "crd": "127333"
+   },
+   "target": {
+    "name": "Firley",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Energy & Utilities"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/aprio-acquires-firley-moran-freer--eassa-expanding-industry-capabilities-and-entering-energy-market-302957074.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1640,
+   "date": "2026-12-03T15:56:00Z",
+   "headline": "Allbirds owner acquires Toms in joint venture with Iconix",
+   "acquirer": {
+    "name": null,
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Toms",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "low",
+   "note": "acquirer not named in the headline",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Consumer & Retail"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Retail Dive",
+     "url": "https://www.retaildive.com/news/toms-footwear-brand-acquired-iconix-allbirds-owner-american-exchange-group/876268/"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1609,
+   "date": "2026-12-03T15:30:00Z",
+   "headline": "Cara Collective Acquires Clear Space Junk Removal",
+   "acquirer": {
+    "name": "Cara Collective",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Clear Space Junk Removal",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Real Estate"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/cara-collective-acquires-clear-space-junk-removal-302956012.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1628,
+   "date": "2026-12-03T15:13:00Z",
+   "headline": "Mercer Advisors buys Pennsylvania tax firm Foresight in Northeast push",
+   "acquirer": {
+    "name": "Mercer Advisors",
+    "slug": "mercer-advisors-private-asset-management-327830",
+    "crd": "327830"
+   },
+   "target": {
+    "name": "Foresight",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Wealth Management & RIAs",
+    "Business Services"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/ria-news/mercer-advisors-buys-pennsylvania-tax-firm-foresight-in-northeast-push/269309"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1610,
+   "date": "2026-12-03T15:00:00Z",
+   "headline": "Landmark Structures to Combine With Global Storage Solutions Provider CST Industries via Acquisition",
+   "acquirer": {
+    "name": "Landmark Structures",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "CST Industries",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "merger",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Other"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/landmark-structures-to-combine-with-global-storage-solutions-provider-cst-industries-via-acquisition-302956859.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1622,
+   "date": "2026-12-03T14:16:39Z",
+   "headline": "Interlink Electronics to acquire Electro-Mechanical Products for up to $20M",
+   "acquirer": {
+    "name": "Interlink Electronics",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Electro-Mechanical Products",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": 20000000.0,
+   "industries": [
+    "Other"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4679154-interlink-electronics-to-acquire-electro-mechanical-products-for-up-to-20m?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1613,
+   "date": "2026-12-03T14:00:00Z",
+   "headline": "Clear Investment Group Acquires 398-Unit Multifamily Portfolio in Cincinnati",
+   "acquirer": {
+    "name": "Clear Investment Group",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "398-Unit Multifamily Portfolio",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Real Estate"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/clear-investment-group-acquires-398-unit-multifamily-portfolio-in-cincinnati-302955794.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1612,
+   "date": "2026-12-03T14:00:00Z",
+   "headline": "White Cap Acquires American Producers Supply Co., a Regional Distributor of Construction and Industrial Supplies",
+   "acquirer": {
+    "name": "White Cap",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "American Producers Supply Co",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Industrials"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/white-cap-acquires-american-producers-supply-co-a-regional-distributor-of-construction-and-industrial-supplies-302956925.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1611,
+   "date": "2026-12-03T14:00:00Z",
+   "headline": "EDGE Acquires Hansaloy, Expanding its Food Processing Offering and U.S. Manufacturing Capabilities",
+   "acquirer": {
+    "name": "EDGE",
+    "slug": "edge-wealth-management-142380",
+    "crd": "142380"
+   },
+   "target": {
+    "name": "Hansaloy",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Industrials",
+    "Consumer & Retail"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/edge-acquires-hansaloy-expanding-its-food-processing-offering-and-us-manufacturing-capabilities-302956144.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1614,
+   "date": "2026-12-03T13:59:00Z",
+   "headline": "Flo Health Acquires Elektra Health as the Company Expands into Telemedicine",
+   "acquirer": {
+    "name": "Flo Health",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Elektra Health",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Healthcare & Life Sciences"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/flo-health-acquires-elektra-health-as-the-company-expands-into-telemedicine-302956352.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1615,
+   "date": "2026-12-03T13:57:00Z",
+   "headline": "Shrieve Chemical Company Acquires Specialty Oilfield Chemicals Business",
+   "acquirer": {
+    "name": "Shrieve Chemical Company",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Specialty Oilfield Chemicals Business",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Energy & Utilities",
+    "Industrials"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/shrieve-chemical-company-acquires-specialty-oilfield-chemicals-business-302956891.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1616,
+   "date": "2026-12-03T13:53:00Z",
+   "headline": "JMT Consulting Appoints Dr. John Davidoff CEO, Acquires Davidoff Strategy, and Promotes Dr. Stephanie Rose-Belcher to President",
+   "acquirer": {
+    "name": "JMT Consulting Appoints Dr. John Davidoff CEO",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Davidoff Strategy",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Business Services"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/jmt-consulting-appoints-dr-john-davidoff-ceo-acquires-davidoff-strategy-and-promotes-dr-stephanie-rose-belcher-to-president-302956335.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1623,
+   "date": "2026-12-03T13:40:24Z",
+   "headline": "Capital Power to be taken private by Apollo, CPPIB in C$14B deal",
+   "acquirer": {
+    "name": "Apollo",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Capital Power",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": 14000000000.0,
+   "industries": [
+    "Private Equity & Asset Management",
+    "Energy & Utilities"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4679120-capital-power-to-be-taken-private-by-apollo-cppib-in-c14b-deal?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1624,
+   "date": "2026-12-03T13:11:53Z",
+   "headline": "Core & Main to acquire Harrington Process Solutions for $2.05B",
+   "acquirer": {
+    "name": "Core & Main",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Harrington Process Solutions",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": 2049999999.9999998,
+   "industries": [
+    "Other"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4679114-core-and-main-to-acquire-harrington-process-solutions-for-2_05b?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1617,
+   "date": "2026-12-03T13:00:00Z",
+   "headline": "Hongli Group Inc. Announces Entering into Stock Purchase Agreement to Acquire 20% Equity Interest in Xell Energy, Inc.",
+   "acquirer": {
+    "name": "Hongli Group Inc. Announces Entering",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Equity Interest",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Energy & Utilities"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/hongli-group-inc-announces-entering-into-stock-purchase-agreement-to-acquire-20-equity-interest-in-xell-energy-inc-302955944.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1618,
+   "date": "2026-12-03T12:12:00Z",
+   "headline": "Pye-Barker Fire & Safety Acquires Atlantic Security Systems, Inc., Strengthening Security Services in the Mid-Atlantic Region",
+   "acquirer": {
+    "name": "Pye-Barker Fire & Safety",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Atlantic Security Systems",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Business Services"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/pye-barker-fire--safety-acquires-atlantic-security-systems-inc-strengthening-security-services-in-the-mid-atlantic-region-302956544.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1619,
+   "date": "2026-12-03T12:00:00Z",
+   "headline": "The Hershey Company Announces Intent to Acquire BUILT Brands",
+   "acquirer": {
+    "name": "Hershey Company Announces Intent",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "BUILT Brands",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": 2800000000.0,
+   "industries": [
+    "Industrials"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/the-hershey-company-announces-intent-to-acquire-built-brands-302956048.html"
+    },
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4679068-hershey-to-buy-protein-bar-maker-built-brands-for-28b?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1629,
+   "date": "2026-12-03T11:32:00Z",
+   "headline": "Osaic adds $700M Illinois family firm as LPL lands Chicago-area retirement specialist",
+   "acquirer": {
+    "name": "Osaic",
+    "slug": "osaic-wealth-23131",
+    "crd": "23131"
+   },
+   "target": {
+    "name": null,
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": 700000000.0,
+   "target_aum_source": "headline",
+   "deal_type": "acquisition",
+   "confidence": "low",
+   "note": "target not named in the headline",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Wealth Management & RIAs"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/independent-broker-dealers/osaic-adds-700m-illinois-family-firm-as-lpl-lands-chicago-area-retirement-specialist/269304"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1626,
+   "date": "2026-12-03T09:45:38Z",
+   "headline": "STMicroelectronics to buy photonics firm PICadvanced",
+   "acquirer": {
+    "name": "STMicroelectronics",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "PICadvanced",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Other"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4679023-stmicroelectronics-to-buy-photonics-firm-picadvanced?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1620,
+   "date": "2026-12-03T07:29:00Z",
+   "headline": "Volvo Trucks acquires French retail partner",
+   "acquirer": {
+    "name": "Volvo Trucks",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "French",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Consumer & Retail"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/volvo-trucks-acquires-french-retail-partner-302956494.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1621,
+   "date": "2026-12-03T07:00:00Z",
+   "headline": "Thunes to Acquire Januar in Landmark Move to Redefine Global Payments Interoperability Across Digital Asset and Fiat Infrastructure",
+   "acquirer": {
+    "name": "Thunes",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Januar",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Fintech & Payments"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/thunes-to-acquire-januar-in-landmark-move-to-redefine-global-payments-interoperability-across-digital-asset-and-fiat-infrastructure-302955672.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1627,
+   "date": "2026-12-02T22:52:42Z",
+   "headline": "PharmaCorp to acquire PharmaChoice Canada-bannered pharmacy for $3.19M",
+   "acquirer": {
+    "name": "PharmaCorp",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "PharmaChoice Canada-bannered",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": 3190000.0,
+   "industries": [
+    "Other"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4678940-pharmacorp-to-acquire-pharmachoice-canada-bannered-pharmacy?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1598,
+   "date": "2026-12-02T21:31:29Z",
+   "headline": "Zeta Global to acquire Tealium, raises Q4 revenue guidance",
+   "acquirer": {
+    "name": "Zeta Global",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Tealium",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Other"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4678900-zeta-global-to-acquire-tealium-raises-q4-revenue-guidance?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1586,
+   "date": "2026-12-02T18:44:00Z",
+   "headline": "Iwi Life and Medella Springs Merge to Form Richwood Life Sciences: Bringing Clinically Studied Natural Products to Doctors, Pharmacists, and Consumers",
+   "acquirer": {
+    "name": "Iwi Life",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Medella Springs",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "merger",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Healthcare & Life Sciences"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/iwi-life-and-medella-springs-merge-to-form-richwood-life-sciences-bringing-clinically-studied-natural-products-to-doctors-pharmacists-and-consumers-302955814.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1587,
+   "date": "2026-12-02T18:08:00Z",
+   "headline": "Arixa Capital Acquires Boomerang Finance",
+   "acquirer": {
+    "name": "Arixa Capital",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Boomerang Finance",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Real Estate"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/arixa-capital-acquires-boomerang-finance-302955782.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1606,
+   "date": "2026-12-02T17:20:35Z",
+   "headline": "A-LA Acquires Texas’ ANM Auto Insurance",
+   "acquirer": {
+    "name": "A-LA",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Texas’ ANM Auto Insurance",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Insurance"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/southcentral/2026/12/02/894316.htm"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1588,
+   "date": "2026-12-02T16:10:00Z",
+   "headline": "Merck KGaA, Darmstadt, Germany, Completes US$ 11.3 Billion Acquisition of Bio-Techne",
+   "acquirer": {
+    "name": "Billion",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Bio-Techne",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "completed",
+   "value_usd": 11300000000.0,
+   "industries": [
+    "Healthcare & Life Sciences"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/merck-kgaa-darmstadt-germany-completes-us-11-3-billion-acquisition-of-bio-techne-302955673.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1607,
+   "date": "2026-12-02T16:00:33Z",
+   "headline": "American Family completes $1.2bn acquisition of Bowhead Specialty",
+   "acquirer": {
+    "name": "American Family",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Bowhead Specialty",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "completed",
+   "value_usd": 1200000000.0,
+   "industries": [
+    "Insurance"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Reinsurance News",
+     "url": "https://www.reinsurancene.ws/american-family-completes-1-2bn-acquisition-of-bowhead-specialty/"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1589,
+   "date": "2026-12-02T15:43:00Z",
+   "headline": "Aria Care Partners Acquires Dental Service Line of SenovaCare",
+   "acquirer": {
+    "name": "Aria Care Partners",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Dental Service Line of SenovaCare",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Healthcare & Life Sciences"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/aria-care-partners-acquires-dental-service-line-of-senovacare-302955600.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1590,
+   "date": "2026-12-02T15:00:00Z",
+   "headline": "Letter AI Acquires The Enablement Squad, Investing in the Future of Enablement",
+   "acquirer": {
+    "name": "Letter AI",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Enablement Squad",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Technology"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/letter-ai-acquires-the-enablement-squad-investing-in-the-future-of-enablement-302954776.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1592,
+   "date": "2026-12-02T14:30:00Z",
+   "headline": "NACB Acquires Cranes101, Creating the Nation's Leading Provider of NCCER Mobile Crane Training and Certification",
+   "acquirer": {
+    "name": "NACB",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Cranes101",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Business Services"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/nacb-acquires-cranes101-creating-the-nations-leading-provider-of-nccer-mobile-crane-training-and-certification-302955564.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1591,
+   "date": "2026-12-02T14:23:00Z",
+   "headline": "GEP ACQUIRES PURECODE AI ENGINEERING TEAM TO STRENGTHEN R&D FOR ITS AI-NATIVE PROCUREMENT AND SUPPLY CHAIN PLATFORM, QUANTUM INTELLIGENCE",
+   "acquirer": {
+    "name": "GEP",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "PURECODE AI ENGINEERING TEAM",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Technology",
+    "Industrials"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/gep-acquires-purecode-ai-engineering-team-to-strengthen-rd-for-its-ai-native-procurement-and-supply-chain-platform-quantum-intelligence-302955547.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1594,
+   "date": "2026-12-02T14:17:00Z",
+   "headline": "Kofile Technologies, Inc. Acquires Neubus",
+   "acquirer": {
+    "name": "Kofile Technologies",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Neubus",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Technology"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/kofile-technologies-inc-acquires-neubus-302954750.html"
+    },
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4679378-peace-acquisition-to-merge-with-lumivance-technologies?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1595,
+   "date": "2026-12-02T14:08:00Z",
+   "headline": "Eagle Aluminum Acquires Stylmark, Inc.",
+   "acquirer": {
+    "name": "Eagle Aluminum",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Stylmark",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Industrials"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/eagle-aluminum-acquires-stylmark-inc-302955523.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1596,
+   "date": "2026-12-02T14:05:00Z",
+   "headline": "Quantum Sky Acquires Sprezzatura to Strengthen AI and DevSecOps Capabilities for VA Customers",
+   "acquirer": {
+    "name": "Quantum Sky",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Sprezzatura",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Technology"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/quantum-sky-acquires-sprezzatura-to-strengthen-ai-and-devsecops-capabilities-for-va-customers-302955004.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1597,
+   "date": "2026-12-02T14:00:00Z",
+   "headline": "HomeFront Brands Acquires Bloomin' Blinds, Its Second Acquisition of 2026",
+   "acquirer": {
+    "name": "Its Second",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": null,
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "low",
+   "note": "target not named in the headline",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Other"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/homefront-brands-acquires-bloomin-blinds-its-second-acquisition-of-2026-302954985.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1599,
+   "date": "2026-12-02T13:16:14Z",
+   "headline": "Stran & Co to acquire Harte Hanks in $35.3M all-cash deal",
+   "acquirer": {
+    "name": "Stran & Co",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Harte Hanks",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": 35300000.0,
+   "industries": [
+    "Industrials"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4678607-stran-co-to-acquire-harte-hanks-in-353m-all-cash-deal?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1578,
+   "date": "2026-12-02T11:16:45Z",
+   "headline": "Cognizant buys Illumifin",
+   "acquirer": {
+    "name": "Cognizant",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Illumifin",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Other"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4678551-cognizant-buys-illumifin?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1569,
+   "date": "2026-12-02T11:05:00Z",
+   "headline": "May River Capital Completes Sale of Parameter to Acuity",
+   "acquirer": {
+    "name": "Acuity",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Parameter",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "completed",
+   "value_usd": null,
+   "industries": [
+    "Private Equity & Asset Management",
+    "Technology",
+    "Industrials"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/may-river-capital-completes-sale-of-parameter-to-acuity-302952779.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1571,
+   "date": "2026-12-02T07:27:00Z",
+   "headline": "ASSA ABLOY acquires Rocky Mountain Hardware in the US",
+   "acquirer": {
+    "name": "ASSA ABLOY",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Rocky Mountain Hardware",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Industrials"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/assa-abloy-acquires-rocky-mountain-hardware-in-the-us-302955102.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1585,
+   "date": "2026-12-02T07:00:53Z",
+   "headline": "UK and overseas regulators approve UK P&I Club and TT Club merger",
+   "acquirer": {
+    "name": null,
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "P&I Club and TT Club",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "merger",
+   "confidence": "low",
+   "note": "acquirer not named in the headline",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Insurance"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Reinsurance News",
+     "url": "https://www.reinsurancene.ws/uk-and-overseas-regulators-approve-uk-pi-club-and-tt-club-merger/"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1573,
+   "date": "2026-12-01T22:50:00Z",
+   "headline": "EIG's MidOcean Energy Acquires Strategic Shareholding in Santos, Expanding Long-Term Australian LNG Position",
+   "acquirer": {
+    "name": "EIG's MidOcean Energy",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Strategic Shareholding",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Energy & Utilities"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/eigs-midocean-energy-acquires-strategic-shareholding-in-santos-expanding-long-term-australian-lng-position-302954604.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1579,
+   "date": "2026-12-01T22:16:43Z",
+   "headline": "StoneX expands in Australia with MST Financial acquisition",
+   "acquirer": {
+    "name": "StoneX",
+    "slug": "stonex-advisors-174182",
+    "crd": "174182"
+   },
+   "target": {
+    "name": "MST Financial",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Other"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4678397-stonex-expands-in-australia-with-mst-financial-acquisition?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1574,
+   "date": "2026-12-01T22:11:00Z",
+   "headline": "GreenPointe Holdings completes acquisition of Treasure Cay",
+   "acquirer": {
+    "name": "GreenPointe Holdings",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Treasure Cay",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "completed",
+   "value_usd": null,
+   "industries": [
+    "Real Estate"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/greenpointe-holdings-completes-acquisition-of-treasure-cay-302954578.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1575,
+   "date": "2026-12-01T21:48:00Z",
+   "headline": "Pennsylvania American Water Acquires Rock Spring Water Company",
+   "acquirer": {
+    "name": "Pennsylvania American Water",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Rock Spring Water Company",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Energy & Utilities"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/pennsylvania-american-water-acquires-rock-spring-water-company-302954562.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1580,
+   "date": "2026-12-01T21:23:29Z",
+   "headline": "John Marshall Bancorp, Eagle Financial get last regulatory approval for merger",
+   "acquirer": {
+    "name": "John Marshall Bancorp",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Eagle Financial",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "merger",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Banking"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4678333-john-marshall-bancorp-eagle-financial-get-last-regulatory-approval-for-merger?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1577,
+   "date": "2026-12-01T21:00:00Z",
+   "headline": "Shell completes acquisition of Tri Star Energy, more than doubling US company-owned convenience retail sites",
+   "acquirer": {
+    "name": "Shell",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Tri Star Energy",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "completed",
+   "value_usd": null,
+   "industries": [
+    "Energy & Utilities",
+    "Consumer & Retail"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/shell-completes-acquisition-of-tri-star-energy-more-than-doubling-us-company-owned-convenience-retail-sites-302954271.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1576,
+   "date": "2026-12-01T21:00:00Z",
+   "headline": "Vanguard Completes Acquisition of Altruist",
+   "acquirer": {
+    "name": "Vanguard",
+    "slug": "vanguard-group-105958",
+    "crd": "105958"
+   },
+   "target": {
+    "name": "Altruist",
+    "slug": "altruist-299398",
+    "crd": "299398"
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "completed",
+   "value_usd": null,
+   "industries": [
+    "Wealth Management & RIAs",
+    "Private Equity & Asset Management"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/vanguard-completes-acquisition-of-altruist-302954525.html"
+    },
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/goria/custodian/vanguard-seals-altruist-deal-taking-direct-stake-in-ria-custody/269264"
+    },
+    {
+     "name": "WealthManagement.com",
+     "url": "https://www.wealthmanagement.com/financial-technology/vanguard-closes-46-billion-deal-for-altruist"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1549,
+   "date": "2026-12-01T17:00:00Z",
+   "headline": "Nations Roof Acquires Ideal Building Solutions, Strengthening Capabilities in Mission-Critical Data Center Roofing",
+   "acquirer": {
+    "name": "Nations Roof",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Ideal Building Solutions",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Technology"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/nations-roof-acquires-ideal-building-solutions-strengthening-capabilities-in-mission-critical-data-center-roofing-302954280.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1568,
+   "date": "2026-12-01T16:37:00Z",
+   "headline": "Authentic Brands Group acquires O’Neill IP",
+   "acquirer": {
+    "name": "Authentic Brands Group",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "O’Neill IP",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Consumer & Retail"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Retail Dive",
+     "url": "https://www.retaildive.com/news/authentic-brands-group-acquires-oneill-ip/875957/"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1550,
+   "date": "2026-12-01T16:06:00Z",
+   "headline": "Spotless Brands Builds Momentum in Philadelphia with Four-Site Car Wash Acquisition",
+   "acquirer": {
+    "name": "Spotless",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Four-Site Car Wash",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Other"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/spotless-brands-builds-momentum-in-philadelphia-with-four-site-car-wash-acquisition-302954195.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1563,
+   "date": "2026-12-01T16:00:00Z",
+   "headline": "Disney+ and Hulu officially merge into one streaming app",
+   "acquirer": {
+    "name": "Disney+",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Hulu",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "merger",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Technology",
+    "Media & Telecom"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "TechCrunch M&A",
+     "url": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1552,
+   "date": "2026-12-01T16:00:00Z",
+   "headline": "Flex Acquires Selfbook, the Fintech Behind $4.2 Billion in Luxury Hotel Bookings",
+   "acquirer": {
+    "name": "Flex",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Selfbook",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Banking",
+    "Fintech & Payments",
+    "Consumer & Retail"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/flex-acquires-selfbook-the-fintech-behind-4-2-billion-in-luxury-hotel-bookings-302954173.html"
+    },
+    {
+     "name": "Banking Dive",
+     "url": "https://www.bankingdive.com/news/flex-steps-into-travel-with-selfbook-deal/876184/"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1551,
+   "date": "2026-12-01T16:00:00Z",
+   "headline": "CargoSprint Acquires MyCartage, Bringing Best-in-Class AI-First Operating System to the Last Mile of International Air Cargo",
+   "acquirer": {
+    "name": "CargoSprint",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "MyCartage",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Technology"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/cargosprint-acquires-mycartage-bringing-best-in-class-ai-first-operating-system-to-the-last-mile-of-international-air-cargo-302950949.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1553,
+   "date": "2026-12-01T15:15:00Z",
+   "headline": "Enterprise Mobility to Acquire Savoya, Leading Platform in Premium Executive Ground Transportation",
+   "acquirer": {
+    "name": "Enterprise Mobility",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Savoya",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Industrials"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/enterprise-mobility-to-acquire-savoya-leading-platform-in-premium-executive-ground-transportation-302954125.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1554,
+   "date": "2026-12-01T14:49:00Z",
+   "headline": "School Specialty Acquires Operating Assets of Steps to Literacy to Expand Custom K-12 Classroom Library Solutions",
+   "acquirer": {
+    "name": "School Specialty",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Operating Assets of Steps",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Other"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/school-specialty-acquires-operating-assets-of-steps-to-literacy-to-expand-custom-k12-classroom-library-solutions-302953580.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1561,
+   "date": "2026-12-01T14:41:40Z",
+   "headline": "Tempus AI completes purchase of Personalis",
+   "acquirer": {
+    "name": "Tempus AI",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Personalis",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "completed",
+   "value_usd": null,
+   "industries": [
+    "Technology"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4677951-tempus-ai-completes-purchase-of-personalis?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1564,
+   "date": "2026-12-01T14:29:47Z",
+   "headline": "Mercer Advisors buys $1B ex-Commonwealth team in Kansas City push",
+   "acquirer": {
+    "name": "Mercer Advisors",
+    "slug": "mercer-advisors-private-asset-management-327830",
+    "crd": "327830"
+   },
+   "target": {
+    "name": "Commonwealth",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": 1000000000.0,
+   "target_aum_source": "headline",
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Wealth Management & RIAs"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/ria-news/mercer-advisors-buys-1b-ex-commonwealth-team-in-kansas-city-push/269254"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1556,
+   "date": "2026-12-01T14:00:00Z",
+   "headline": "Russell Reynolds Associates Acquires Boardspan, Strengthening Its Market-Leading Board Effectiveness Offering",
+   "acquirer": {
+    "name": "Russell Reynolds Associates",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Boardspan",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Technology"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/russell-reynolds-associates-acquires-boardspan-strengthening-its-market-leading-board-effectiveness-offering-302953077.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1555,
+   "date": "2026-12-01T14:00:00Z",
+   "headline": "GSE WORLDWIDE ACQUIRES POSITION SPORTS, EXPANDING EVENTS CAPABILITIES AND OWNED-AND-OPERATED PORTFOLIO",
+   "acquirer": {
+    "name": "GSE WORLDWIDE",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "POSITION SPORTS",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Real Estate",
+    "Media & Telecom"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/gse-worldwide-acquires-position-sports-expanding-events-capabilities-and-owned-and-operated-portfolio-302953530.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1557,
+   "date": "2026-12-01T13:50:00Z",
+   "headline": "Outcomes Matter Innovations (OMI) Announces Acquisition of Althea.ai to Deliver End-to-End Specialty Value-Based Care Management",
+   "acquirer": {
+    "name": "Outcomes Matter Innovations",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Althea.ai",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Technology"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/outcomes-matter-innovations-omi-announces-acquisition-of-altheaai-to-deliver-end-to-end-specialty-value-based-care-management-302954029.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1558,
+   "date": "2026-12-01T13:45:00Z",
+   "headline": "Crosslake Acquires TechTorch, Expanding AI-Native Growth Solutions for Private Equity",
+   "acquirer": {
+    "name": "Crosslake",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "TechTorch",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Private Equity & Asset Management",
+    "Technology"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/crosslake-acquires-techtorch-expanding-ai-native-growth-solutions-for-private-equity-302953334.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1559,
+   "date": "2026-12-01T13:15:00Z",
+   "headline": "IT Supply Solutions and EDE Solutions Merge to Expand Nationwide IT Asset Disposition and IT Lifecycle Management Services",
+   "acquirer": {
+    "name": "IT Supply Solutions",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "EDE Solutions",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "merger",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Private Equity & Asset Management"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/it-supply-solutions-and-ede-solutions-merge-to-expand-nationwide-it-asset-disposition-and-it-lifecycle-management-services-302952934.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1560,
+   "date": "2026-12-01T13:07:00Z",
+   "headline": "J.S. Held Acquires Contents Consulting LLC, Expanding Complex and High-Value Insurance Claims Capabilities",
+   "acquirer": {
+    "name": "J.S. Held",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Contents Consulting LLC",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Insurance",
+    "Business Services"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/js-held-acquires-contents-consulting-llc-expanding-complex-and-high-value-insurance-claims-capabilities-302953455.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1562,
+   "date": "2026-12-01T12:09:23Z",
+   "headline": "Knife River buys CalPortland Construction to expand in California",
+   "acquirer": {
+    "name": "Knife River",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "CalPortland Construction",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Industrials"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4677831-knife-river-buys-calportland-construction-to-expand-in-california?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1567,
+   "date": "2026-12-01T08:00:00Z",
+   "headline": "J&J adds more color to massive US investment with $850M outlay on R&D, manufacturing upgrades",
+   "acquirer": {
+    "name": "J&J",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": null,
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "low",
+   "note": "target not named in the headline",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Healthcare & Life Sciences",
+    "Industrials"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Fierce Pharma",
+     "url": "https://www.fiercepharma.com/pharma/jj-details-55b-us-investment-plan-850m-spend-rd-and-manufacturing-upgrades"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1565,
+   "date": "2026-12-01T08:00:00Z",
+   "headline": "Shionogi to buy F2G for $800M upfront, doubling down on late-stage antifungal candidate",
+   "acquirer": {
+    "name": "Shionogi",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "F2G",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "terminated",
+   "value_usd": 800000000.0,
+   "industries": [
+    "Healthcare & Life Sciences"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Fierce Biotech",
+     "url": "https://www.fiercebiotech.com/biotech/shionogi-buy-f2g-800m-doubling-down-late-stage-antifungal-candidate"
+    },
+    {
+     "name": "BioPharma Dive",
+     "url": "https://www.biopharmadive.com/news/shionogi-acquisition-f2g-olorofim-antifungal-aspergillus/875972/"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1518,
+   "date": "2026-12-01T03:03:00Z",
+   "headline": "HAPE ACQUIRES FRENCH RETRO TOY BRAND BAGHERA",
+   "acquirer": {
+    "name": "HAPE",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "FRENCH RETRO TOY BRAND BAGHERA",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Other"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/hape-acquires-french-retro-toy-brand-baghera-302953293.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1519,
+   "date": "2026-12-01T00:22:00Z",
+   "headline": "SJE® Acquires Piedmont Automation and Industrial Control Panels, Inc., Expanding Southeast Automation Capabilities",
+   "acquirer": {
+    "name": "SJE",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Piedmont Automation and Industrial Control Panels",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "raised by a matching press release (was: several targets in one headline)",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Industrials"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/sje-acquires-piedmont-automation-and-industrial-control-panels-inc-expanding-southeast-automation-capabilities-302953192.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1530,
+   "date": "2026-11-30T22:08:08Z",
+   "headline": "Grupo Aeroportuario del Sureste to merge with Inversiones y Técnicas Aeroportuarias",
+   "acquirer": {
+    "name": "Sureste",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Técnicas Aeroportuarias",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "merger",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Other"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4677558-grupo-aeroportuario-del-sureste-to-merge-with-inversiones-y-tecnicas-aeroportuarias?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1540,
+   "date": "2026-11-30T21:42:23Z",
+   "headline": "Carson Group adds $1B PGI Wealth Management in Tampa deal",
+   "acquirer": {
+    "name": "Carson Group",
+    "slug": "carson-group-investing-291744",
+    "crd": "291744"
+   },
+   "target": {
+    "name": "PGI Wealth Management",
+    "slug": "pgi-wealth-management-297517",
+    "crd": "297517"
+   },
+   "target_aum_usd": 930625185.0,
+   "target_aum_source": "sec",
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Wealth Management & RIAs"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/ria-news/carson-group-adds-1b-pgi-wealth-management-in-tampa-deal/269247"
+    },
+    {
+     "name": "WealthManagement.com",
+     "url": "https://www.wealthmanagement.com/ria-news/carson-group-acquires-18-billion-norden-group"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1520,
+   "date": "2026-11-30T19:20:00Z",
+   "headline": "Audioboom Announces Acquisition of Sonoro Global Media Corp., the Leading Spanish-Language Podcast Network",
+   "acquirer": {
+    "name": "Audioboom",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Sonoro Global Media Corp",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Media & Telecom"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/audioboom-announces-acquisition-of-sonoro-global-media-corp-the-leading-spanish-language-podcast-network-302952960.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1521,
+   "date": "2026-11-30T19:12:00Z",
+   "headline": "Composition Wealth Acquires Snider Financial Group and Evexia Wealth, Adding $1 Billion in Client Assets",
+   "acquirer": {
+    "name": "Composition Wealth",
+    "slug": "composition-wealth-143483",
+    "crd": "143483"
+   },
+   "target": {
+    "name": "Snider Financial Group and Evexia Wealth",
+    "slug": "snider-financial-group-117392",
+    "crd": "117392"
+   },
+   "target_aum_usd": 549695384.0,
+   "target_aum_source": "sec",
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "raised by a matching press release (was: several targets in one headline)",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Wealth Management & RIAs"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/composition-wealth-acquires-snider-financial-group-and-evexia-wealth-adding-1-billion-in-client-assets-302952951.html"
+    },
+    {
+     "name": "WealthManagement.com",
+     "url": "https://www.wealthmanagement.com/ria-news/composition-wealth-acquires-two-rias-with-1-billion"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1522,
+   "date": "2026-11-30T18:25:00Z",
+   "headline": "Luminate Bank Acquires Sammamish Mortgage in Strategic Asset Purchase",
+   "acquirer": {
+    "name": "Luminate Bank",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Sammamish Mortgage",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Banking"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/luminate-bank-acquires-sammamish-mortgage-in-strategic-asset-purchase-302952918.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1537,
+   "date": "2026-11-30T17:01:41Z",
+   "headline": "Accenture buys majority stake in Volkswagen-backed engineering group",
+   "acquirer": {
+    "name": "Accenture",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": null,
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "stake",
+   "confidence": "low",
+   "note": "target not named in the headline",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Industrials"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Financial Times Companies",
+     "url": "https://www.ft.com/content/fadfdf44-69c4-40e7-8bc5-5b2c92166490?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1524,
+   "date": "2026-11-30T17:00:00Z",
+   "headline": "Arcline-Backed Continental Aerospace Technologies Acquires Western Skyways",
+   "acquirer": {
+    "name": "Continental Aerospace Technologies",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Western Skyways",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Technology",
+    "Industrials"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-acquires-western-skyways-302952734.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1523,
+   "date": "2026-11-30T17:00:00Z",
+   "headline": "Marquez Brothers International, Inc. Acquires Bar-M® and Charlie's Pride® Brands from Serv-Rite Meat Company, Inc.",
+   "acquirer": {
+    "name": "Marquez Brothers International",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Brands",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Consumer & Retail"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/marquez-brothers-international-inc-acquires-bar-m-and-charlies-pride-brands-from-serv-rite-meat-company-inc-302951914.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1525,
+   "date": "2026-11-30T16:39:00Z",
+   "headline": "Active Waste Solutions Acquires Suburban Sanitation, Expanding Residential Trash and Recycling Service in the Charlotte Region",
+   "acquirer": {
+    "name": "Active Waste Solutions",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Suburban Sanitation",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Industrials"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/active-waste-solutions-acquires-suburban-sanitation-expanding-residential-trash-and-recycling-service-in-the-charlotte-region-302952843.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1548,
+   "date": "2026-11-30T16:37:21Z",
+   "headline": "Dominion and NextEra make final pitch on merger to Virginia regulators",
+   "acquirer": {
+    "name": "Dominion",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "NextEra",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "merger",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Energy & Utilities"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Utility Dive",
+     "url": "https://www.utilitydive.com/news/dominion-nextera-make-final-pitch-merger-virginia-scc/875885/"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1544,
+   "date": "2026-11-30T16:36:14Z",
+   "headline": "First Citizens acquires assets of failed Indiana bank",
+   "acquirer": {
+    "name": "First Citizens",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": null,
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "low",
+   "note": "target not named in the headline",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Banking"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Banking Dive",
+     "url": "https://www.bankingdive.com/news/indiana-bank-failure-united-fidelity-first-citizens-fdic/875877/"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1526,
+   "date": "2026-11-30T16:28:00Z",
+   "headline": "VINFAST ANNOUNCES ACQUISITION OF MANUFACTURING FACILITY IN MEXICO FROM MERCEDES-BENZ AND NISSAN",
+   "acquirer": {
+    "name": "VINFAST",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "MANUFACTURING FACILITY",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Industrials"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/vinfast-announces-acquisition-of-manufacturing-facility-in-mexico-from-mercedes-benz-and-nissan-302952828.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1545,
+   "date": "2026-11-30T15:49:07Z",
+   "headline": "UHS to sell South Carolina hospital to Piedmont for $500M",
+   "acquirer": {
+    "name": "Piedmont",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "UHS’s South Carolina hospital",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": 500000000.0,
+   "industries": [
+    "Healthcare & Life Sciences"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Healthcare Dive",
+     "url": "https://www.healthcaredive.com/news/uhs-to-sell-south-carolina-hospital-to-piedmont-for-500m/875867/"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1539,
+   "date": "2026-11-30T15:17:12Z",
+   "headline": "Merit Acquires $930M RIA, Establishes San Francisco Beachhead",
+   "acquirer": {
+    "name": "Merit",
+    "slug": "merit-financial-advisors-142457",
+    "crd": "142457"
+   },
+   "target": {
+    "name": "Its Way",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Wealth Management & RIAs"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "WealthManagement.com",
+     "url": "https://www.wealthmanagement.com/ria-news/-34b-merit-acquires-to-land-first-san-francisco-office-with-930m-ria"
+    },
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/ria-news/merit-financial-buys-930m-san-francisco-ria-in-first-bay-area-deal/269240"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1527,
+   "date": "2026-11-30T15:05:00Z",
+   "headline": "Awin Acquires Majority Stake in Upfluence to Accelerate Global Creator Commerce Growth",
+   "acquirer": {
+    "name": "Awin",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Upfluence",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "stake",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Technology"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/awin-acquires-majority-stake-in-upfluence-to-accelerate-global-creator-commerce-growth-302952600.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1528,
+   "date": "2026-11-30T15:00:00Z",
+   "headline": "DALZIEL ACQUIRES BEACON FOODS",
+   "acquirer": {
+    "name": "DALZIEL",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "BEACON FOODS",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Consumer & Retail"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/dalziel-acquires-beacon-foods-302952266.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1531,
+   "date": "2026-11-30T14:33:20Z",
+   "headline": "Neptune Insurance to buy Flow Flood in all-cash deal",
+   "acquirer": {
+    "name": "Neptune Insurance",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Flow Flood",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Insurance"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4677326-neptune-insurance-to-buy-flow-flood-in-all-cash-deal?source=feed_tag_m_a"
+    },
+    {
+     "name": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/west/2026/12/03/894152.htm"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1529,
+   "date": "2026-11-30T14:28:00Z",
+   "headline": "Nielsen Completes Acquisition of DoubleVerify",
+   "acquirer": {
+    "name": "Nielsen",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "DoubleVerify",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "completed",
+   "value_usd": null,
+   "industries": [
+    "Media & Telecom"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/nielsen-completes-acquisition-of-doubleverify-302952701.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1532,
+   "date": "2026-11-30T13:30:16Z",
+   "headline": "Axia to buy Plaza Retail REIT for C$5.42/trust unit in cash",
+   "acquirer": {
+    "name": "Axia",
+    "slug": "axia-advisory-107571",
+    "crd": "107571"
+   },
+   "target": {
+    "name": "Plaza Retail REIT",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Consumer & Retail",
+    "Real Estate"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4677277-axia-to-buy-plaza-retail-reit-for-c542trust-unit-in-cash?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1533,
+   "date": "2026-11-30T13:12:40Z",
+   "headline": "Magellan Copper and Gold to buy 50% stake in Royal Copper",
+   "acquirer": {
+    "name": "Magellan Copper and Gold",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Royal Copper",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "stake",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Other"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4677254-magellan-copper-and-gold-to-buy-50-stake-in-royal-copper?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1534,
+   "date": "2026-11-30T09:01:53Z",
+   "headline": "KKR to acquire majority stake in rigid packaging leader Logoplaste",
+   "acquirer": {
+    "name": "KKR",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Logoplaste",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "stake",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Private Equity & Asset Management",
+    "Industrials"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4677172-kkr-to-acquire-majority-stake-in-rigid-packaging-leader-logoplaste?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1535,
+   "date": "2026-11-30T08:19:52Z",
+   "headline": "Minerals Technologies to buy Clariant’s adsorbents division in debt-funded $957M transaction",
+   "acquirer": {
+    "name": "Minerals Technologies",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Clariant",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": 957000000.0,
+   "industries": [
+    "Technology"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4677170-minerals-technologies-to-buy-clariants-adsorbents-division-in-debt-funded-957m-transaction?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1546,
+   "date": "2026-11-30T08:00:00Z",
+   "headline": "Labcorp snaps up ‘select assets’ of MAKO Medical to boost lab, diagnostic offerings",
+   "acquirer": {
+    "name": "Labcorp",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "MAKO Medical",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Healthcare & Life Sciences"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Fierce Biotech",
+     "url": "https://www.fiercebiotech.com/medtech/labcorp-snaps-select-assets-mako-medical-boost-lab-diagnostic-offerings"
+    },
+    {
+     "name": "Healthcare Dive",
+     "url": "https://www.healthcaredive.com/news/labcorp-inks-deal-to-buy-select-assets-of-mako-medical/876107/"
+    }
+   ]
+  }
+ ],
+ "total_disclosed_aum_usd": 1700000000.0,
+ "disclosed_aum_deals": 2,
+ "total_disclosed_value_usd": 33665490000.0,
+ "disclosed_value_deals": 11,
+ "industry_counts": [
+  {
+   "industry": "Industrials",
+   "deals": 22
+  },
+  {
+   "industry": "Technology",
+   "deals": 19
+  },
+  {
+   "industry": "Other",
+   "deals": 17
+  },
+  {
+   "industry": "Consumer & Retail",
+   "deals": 10
+  },
+  {
+   "industry": "Energy & Utilities",
+   "deals": 9
+  },
+  {
+   "industry": "Healthcare & Life Sciences",
+   "deals": 9
+  },
+  {
+   "industry": "Wealth Management & RIAs",
+   "deals": 7
+  },
+  {
+   "industry": "Insurance",
+   "deals": 6
+  },
+  {
+   "industry": "Private Equity & Asset Management",
+   "deals": 6
+  },
+  {
+   "industry": "Real Estate",
+   "deals": 6
+  },
+  {
+   "industry": "Banking",
+   "deals": 5
+  },
+  {
+   "industry": "Business Services",
+   "deals": 5
+  },
+  {
+   "industry": "Media & Telecom",
+   "deals": 5
+  },
+  {
+   "industry": "Fintech & Payments",
+   "deals": 3
+  }
+ ],
+ "top_acquirers": [
+  {
+   "name": "Mercer Advisors",
+   "slug": "mercer-advisors-private-asset-management-327830",
+   "deals": 2
+  },
+  {
+   "name": "A-LA",
+   "slug": null,
+   "deals": 1
+  },
+  {
+   "name": "Accenture",
+   "slug": null,
+   "deals": 1
+  },
+  {
+   "name": "Active Waste Solutions",
+   "slug": null,
+   "deals": 1
+  },
+  {
+   "name": "Acuity",
+   "slug": null,
+   "deals": 1
+  }
+ ],
+ "paragraph": null,
+ "ai": false
+}

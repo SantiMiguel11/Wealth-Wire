@@ -1,0 +1,72 @@
+{
+ "schema_version": 1,
+ "slug": "pgi-wealth-management-297517",
+ "name": "Pgi Wealth Management",
+ "legal_name": "Philip James Wealth Management",
+ "crd": "297517",
+ "sec_number": "801-119808",
+ "city": "Alpharetta",
+ "state": "GA",
+ "sec_aum_usd": 930625185.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/297517",
+ "stories": [
+  {
+   "cluster_id": 1540,
+   "headline": "Carson Group adds $1B PGI Wealth Management in Tampa deal",
+   "url": "https://www.investmentnews.com/ria-news/carson-group-adds-1b-pgi-wealth-management-in-tampa-deal/269247",
+   "category": "Wealth Management & RIAs",
+   "last_published": "2026-12-02T18:04:27Z",
+   "outlet_count": 2,
+   "sources": [
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/ria-news/carson-group-adds-1b-pgi-wealth-management-in-tampa-deal/269247"
+    },
+    {
+     "name": "WealthManagement.com",
+     "url": "https://www.wealthmanagement.com/ria-news/carson-group-acquires-18-billion-norden-group"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1540,
+   "date": "2026-11-30T21:42:23Z",
+   "headline": "Carson Group adds $1B PGI Wealth Management in Tampa deal",
+   "acquirer": {
+    "name": "Carson Group",
+    "slug": "carson-group-investing-291744",
+    "crd": "291744"
+   },
+   "target": {
+    "name": "PGI Wealth Management",
+    "slug": "pgi-wealth-management-297517",
+    "crd": "297517"
+   },
+   "target_aum_usd": 930625185.0,
+   "target_aum_source": "sec",
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Wealth Management & RIAs"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/ria-news/carson-group-adds-1b-pgi-wealth-management-in-tampa-deal/269247"
+    },
+    {
+     "name": "WealthManagement.com",
+     "url": "https://www.wealthmanagement.com/ria-news/carson-group-acquires-18-billion-norden-group"
+    }
+   ],
+   "role": "target"
+  }
+ ]
+}

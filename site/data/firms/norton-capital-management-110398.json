@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "norton-capital-management-110398",
+ "name": "Norton Capital Management",
+ "legal_name": "Norton Capital Management",
+ "crd": "110398",
+ "sec_number": "801-111866",
+ "city": "Henrico",
+ "state": "VA",
+ "sec_aum_usd": 131929934.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/110398",
+ "stories": [
+  {
+   "cluster_id": 1726,
+   "headline": "Norton Packaging to Merge with M&M Industries",
+   "url": "https://www.prnewswire.com/news-releases/norton-packaging-to-merge-with-mm-industries-302964611.html",
+   "category": "Industrials",
+   "last_published": "2026-12-11T14:30:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/norton-packaging-to-merge-with-mm-industries-302964611.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "closed-loop-capital-management-307079",
+ "name": "Closed Loop Capital Management",
+ "legal_name": "Closed Loop Partners",
+ "crd": "307079",
+ "sec_number": "801-118176",
+ "city": "New York",
+ "state": "NY",
+ "sec_aum_usd": 466385930.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/307079",
+ "stories": [
+  {
+   "cluster_id": 1658,
+   "headline": "Closed Loop Private Equity-Backed Sage Sustainable Electronics Acquires Global Asset, Expanding National IT Asset Disposition Platform Into Texas",
+   "url": "https://www.prnewswire.com/news-releases/closed-loop-private-equity-backed-sage-sustainable-electronics-acquires-global-asset-expanding-national-it-asset-disposition-platform-into-texas-302958834.html",
+   "category": "Private Equity & Asset Management",
+   "last_published": "2026-12-07T14:00:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/closed-loop-private-equity-backed-sage-sustainable-electronics-acquires-global-asset-expanding-national-it-asset-disposition-platform-into-texas-302958834.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "tempus-wealth-planning-285349",
+ "name": "Tempus Wealth Planning",
+ "legal_name": "Tempus Wealth Planning",
+ "crd": "285349",
+ "sec_number": "801-108462",
+ "city": "Irvine",
+ "state": "CA",
+ "sec_aum_usd": 699383573.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/285349",
+ "stories": [
+  {
+   "cluster_id": 1561,
+   "headline": "Tempus AI completes purchase of Personalis",
+   "url": "https://seekingalpha.com/news/4677951-tempus-ai-completes-purchase-of-personalis?source=feed_tag_m_a",
+   "category": "Technology",
+   "last_published": "2026-12-01T14:41:40Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4677951-tempus-ai-completes-purchase-of-personalis?source=feed_tag_m_a"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

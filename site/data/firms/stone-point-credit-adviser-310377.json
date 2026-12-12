@@ -1,0 +1,65 @@
+{
+ "schema_version": 1,
+ "slug": "stone-point-credit-adviser-310377",
+ "name": "Stone Point Credit Adviser",
+ "legal_name": "Stone Point Credit Adviser",
+ "crd": "310377",
+ "sec_number": "801-119517",
+ "city": "Greenwich",
+ "state": "CT",
+ "sec_aum_usd": 11125807494.0,
+ "sec_aum_as_of": "2026-11-02",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/310377",
+ "stories": [
+  {
+   "cluster_id": 1706,
+   "headline": "Stone Point Credit to acquire majority stake in insurance-focused asset manager AAM",
+   "url": "https://www.reinsurancene.ws/stone-point-credit-to-acquire-majority-stake-in-insurance-focused-asset-manager-aam/",
+   "category": "Insurance",
+   "last_published": "2026-12-09T15:00:47Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "Reinsurance News",
+     "url": "https://www.reinsurancene.ws/stone-point-credit-to-acquire-majority-stake-in-insurance-focused-asset-manager-aam/"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1706,
+   "date": "2026-12-09T15:00:47Z",
+   "headline": "Stone Point Credit to acquire majority stake in insurance-focused asset manager AAM",
+   "acquirer": {
+    "name": "Stone Point Credit",
+    "slug": "stone-point-credit-adviser-310377",
+    "crd": "310377"
+   },
+   "target": {
+    "name": "AAM",
+    "slug": "aam-109875",
+    "crd": "109875"
+   },
+   "target_aum_usd": 27488721707.0,
+   "target_aum_source": "sec",
+   "deal_type": "stake",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Insurance",
+    "Private Equity & Asset Management"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Reinsurance News",
+     "url": "https://www.reinsurancene.ws/stone-point-credit-to-acquire-majority-stake-in-insurance-focused-asset-manager-aam/"
+    }
+   ],
+   "role": "acquirer"
+  }
+ ]
+}
