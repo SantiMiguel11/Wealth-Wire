@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "boca-wealth-advisors-108038",
+ "name": "Boca Wealth Advisors",
+ "legal_name": "Boca Wealth Advisors",
+ "crd": "108038",
+ "sec_number": "801-56858",
+ "city": "Boca Raton",
+ "state": "FL",
+ "sec_aum_usd": 378570000.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/108038",
+ "stories": [
+  {
+   "cluster_id": 1775,
+   "headline": "AmTrust Sells Boca Office Building to Florida Peninsula Firms for $18 Million",
+   "url": "https://www.insurancejournal.com/news/southeast/2026/12/15/895946.htm",
+   "category": "Insurance",
+   "last_published": "2026-12-15T16:39:58Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/southeast/2026/12/15/895946.htm"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

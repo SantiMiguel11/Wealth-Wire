@@ -1,0 +1,65 @@
+{
+ "schema_version": 1,
+ "slug": "cresset-asset-management-288566",
+ "name": "Cresset Asset Management",
+ "legal_name": "Cresset Asset Management",
+ "crd": "288566",
+ "sec_number": "801-110753",
+ "city": "Chicago",
+ "state": "IL",
+ "sec_aum_usd": 78936263960.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/288566",
+ "stories": [
+  {
+   "cluster_id": 1813,
+   "headline": "Cresset Acquires Kovarik & Kim in First CPA Deal",
+   "url": "https://www.wealthmanagement.com/ria-news/cresset-acquires-kovarik-kim-in-first-cpa-deal",
+   "category": "Wealth Management & RIAs",
+   "last_published": "2026-12-16T19:42:31Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "WealthManagement.com",
+     "url": "https://www.wealthmanagement.com/ria-news/cresset-acquires-kovarik-kim-in-first-cpa-deal"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1813,
+   "date": "2026-12-16T19:42:31Z",
+   "headline": "Cresset Acquires Kovarik & Kim in First CPA Deal",
+   "acquirer": {
+    "name": "Cresset",
+    "slug": "cresset-asset-management-288566",
+    "crd": "288566"
+   },
+   "target": {
+    "name": "Kovarik & Kim",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Wealth Management & RIAs",
+    "Business Services"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "WealthManagement.com",
+     "url": "https://www.wealthmanagement.com/ria-news/cresset-acquires-kovarik-kim-in-first-cpa-deal"
+    }
+   ],
+   "role": "acquirer"
+  }
+ ]
+}

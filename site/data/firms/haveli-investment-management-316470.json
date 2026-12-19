@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "haveli-investment-management-316470",
+ "name": "Haveli Investment Management",
+ "legal_name": "Haveli Investment Management",
+ "crd": "316470",
+ "sec_number": "801-123111",
+ "city": "Austin",
+ "state": "TX",
+ "sec_aum_usd": 6031090979.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/316470",
+ "stories": [
+  {
+   "cluster_id": 1771,
+   "headline": "Tecsys to be acquired by Haveli Investments for C$60.00 per share in cash",
+   "url": "https://seekingalpha.com/news/4682548-tecsys-to-be-acquired-by-haveli-investments-for-c6000-per-share-in-cash?source=feed_tag_m_a",
+   "category": "Other",
+   "last_published": "2026-12-15T13:43:40Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4682548-tecsys-to-be-acquired-by-haveli-investments-for-c6000-per-share-in-cash?source=feed_tag_m_a"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

@@ -1,0 +1,495 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-18",
+ "generated_at": "2026-12-19T06:05:45Z",
+ "ai": false,
+ "opener": null,
+ "items": [
+  {
+   "cluster_id": 1861,
+   "headline": "Sterling Announces Agreement to Acquire Birdsong Construction Company",
+   "url": "https://www.prnewswire.com/news-releases/sterling-announces-agreement-to-acquire-birdsong-construction-company-302971441.html",
+   "category": "Industrials",
+   "industries": [
+    "Industrials"
+   ],
+   "deal": {
+    "acquirer": "Sterling",
+    "target": "Birdsong Construction Company",
+    "type": "acquisition",
+    "stage": "announced",
+    "value_usd": 405000000.0
+   },
+   "outlet_count": 2,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/sterling-announces-agreement-to-acquire-birdsong-construction-company-302971441.html"
+    },
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4684381-sterling-infrastructure-to-acquire-birdsong-construction-for-405m?source=feed_tag_m_a"
+    }
+   ],
+   "firms": [],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1850,
+   "headline": "GI Partners to Sell Aras to Renesas for $2.25 Billion",
+   "url": "https://www.prnewswire.com/news-releases/gi-partners-to-sell-aras-to-renesas-for-2-25-billion-302971420.html",
+   "category": "Private Equity & Asset Management",
+   "industries": [
+    "Private Equity & Asset Management",
+    "Technology",
+    "Industrials"
+   ],
+   "deal": {
+    "acquirer": "Renesas",
+    "target": "Aras",
+    "type": "acquisition",
+    "stage": "announced",
+    "value_usd": 2250000000.0
+   },
+   "outlet_count": 2,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/gi-partners-to-sell-aras-to-renesas-for-2-25-billion-302971420.html"
+    },
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4684199-renesas-electronics-to-acquire-plm-software-firm-aras-for-225b-in-cash?source=feed_tag_m_a"
+    }
+   ],
+   "firms": [
+    {
+     "name": "Gi Partners",
+     "slug": "gi-partners-161573"
+    }
+   ],
+   "aum_usd": 35738096082.0,
+   "aum_source": "sec",
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1854,
+   "headline": "ReNew Wound Care and Encore Wound Care Merge to Form RenewCore Health",
+   "url": "https://www.prnewswire.com/news-releases/renew-wound-care-and-encore-wound-care-merge-to-form-renewcore-health-302971865.html",
+   "category": "Healthcare & Life Sciences",
+   "industries": [
+    "Healthcare & Life Sciences"
+   ],
+   "deal": {
+    "acquirer": "ReNew Wound Care",
+    "target": "Encore Wound Care",
+    "type": "merger",
+    "stage": "announced",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/renew-wound-care-and-encore-wound-care-merge-to-form-renewcore-health-302971865.html"
+    }
+   ],
+   "firms": [],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1869,
+   "headline": "Progressive to Buy Fetch Pet Insurance for $1.2 Billion",
+   "url": "https://www.insurancejournal.com/news/national/2026/12/18/896490.htm",
+   "category": "Insurance",
+   "industries": [
+    "Insurance",
+    "Consumer & Retail"
+   ],
+   "deal": {
+    "acquirer": "Progressive",
+    "target": "Fetch Pet Insurance",
+    "type": "acquisition",
+    "stage": "announced",
+    "value_usd": 1200000000.0
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/national/2026/12/18/896490.htm"
+    }
+   ],
+   "firms": [
+    {
+     "name": "Warburg Pincus",
+     "slug": "warburg-pincus-156945"
+    }
+   ],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1855,
+   "headline": "Jencap Group to Acquire Tysers Live",
+   "url": "https://www.prnewswire.com/news-releases/jencap-group-to-acquire-tysers-live-302971758.html",
+   "category": "Insurance",
+   "industries": [
+    "Insurance",
+    "Media & Telecom"
+   ],
+   "deal": {
+    "acquirer": "Jencap Group",
+    "target": "Tysers Live",
+    "type": "acquisition",
+    "stage": "announced",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/jencap-group-to-acquire-tysers-live-302971758.html"
+    }
+   ],
+   "firms": [
+    {
+     "name": "Jencap Group",
+     "slug": null
+    }
+   ],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1862,
+   "headline": "Sprott, Yellow Cake in advanced talks for potential combination",
+   "url": "https://seekingalpha.com/news/4684440-sprott-yellow-cake-in-advanced-talks-for-potential-combination?source=feed_tag_m_a",
+   "category": "Other",
+   "industries": [
+    "Other"
+   ],
+   "deal": {
+    "acquirer": "Sprott",
+    "target": "Yellow Cake",
+    "type": "merger",
+    "stage": "rumored",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4684440-sprott-yellow-cake-in-advanced-talks-for-potential-combination?source=feed_tag_m_a"
+    }
+   ],
+   "firms": [
+    {
+     "name": "Sprott Asset Management Usa",
+     "slug": "sprott-asset-management-usa-139022"
+    }
+   ],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1856,
+   "headline": "Stonepeak and Bernhard Complete Acquisition of Cleco",
+   "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html",
+   "category": "Other",
+   "industries": [
+    "Other"
+   ],
+   "deal": {
+    "acquirer": "Stonepeak and Bernhard",
+    "target": "Cleco",
+    "type": "acquisition",
+    "stage": "completed",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+    }
+   ],
+   "firms": [
+    {
+     "name": "Stonepeak",
+     "slug": "stonepeak-159699"
+    },
+    {
+     "name": "Bernhard Capital Partners Management",
+     "slug": "bernhard-capital-partners-management-168155"
+    },
+    {
+     "name": "Cleco Group",
+     "slug": null
+    }
+   ],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1857,
+   "headline": "PHOENIX INVESTORS ACQUIRES FORMER TENNECO FACILITY IN HARTWELL, GEORGIA",
+   "url": "https://www.prnewswire.com/news-releases/phoenix-investors-acquires-former-tenneco-facility-in-hartwell-georgia-302971304.html",
+   "category": "Private Equity & Asset Management",
+   "industries": [
+    "Private Equity & Asset Management",
+    "Industrials",
+    "Real Estate"
+   ],
+   "deal": {
+    "acquirer": "PHOENIX INVESTORS",
+    "target": "TENNECO FACILITY",
+    "type": "acquisition",
+    "stage": "announced",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/phoenix-investors-acquires-former-tenneco-facility-in-hartwell-georgia-302971304.html"
+    }
+   ],
+   "firms": [],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1863,
+   "headline": "Tilray to acquire Carlsberg’s Canadian business for C$100M",
+   "url": "https://seekingalpha.com/news/4684394-tilray-acquire-carlsbergs-canadian-business?source=feed_tag_m_a",
+   "category": "Other",
+   "industries": [
+    "Other"
+   ],
+   "deal": {
+    "acquirer": "Tilray",
+    "target": "Carlsberg’s Canadian",
+    "type": "acquisition",
+    "stage": "announced",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4684394-tilray-acquire-carlsbergs-canadian-business?source=feed_tag_m_a"
+    }
+   ],
+   "firms": [],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1858,
+   "headline": "Lexxel Acquires MVN Associates, Expanding Marine and Power Generation Infrastructure Capabilities",
+   "url": "https://www.prnewswire.com/news-releases/lexxel-acquires-mvn-associates-expanding-marine-and-power-generation-infrastructure-capabilities-302971734.html",
+   "category": "Energy & Utilities",
+   "industries": [
+    "Energy & Utilities"
+   ],
+   "deal": {
+    "acquirer": "Lexxel",
+    "target": "MVN Associates",
+    "type": "acquisition",
+    "stage": "announced",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/lexxel-acquires-mvn-associates-expanding-marine-and-power-generation-infrastructure-capabilities-302971734.html"
+    }
+   ],
+   "firms": [
+    {
+     "name": "Avance Investment Management",
+     "slug": "avance-investment-management-310749"
+    }
+   ],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1864,
+   "headline": "Brink’s offloads NoteMachine/TestLink UK to receive CMA approval for NCR Atleos",
+   "url": "https://seekingalpha.com/news/4684363-brinks-offloads-notemachinetestlink-uk-to-receive-cma-approval-for-ncr-atleos?source=feed_tag_m_a",
+   "category": "Other",
+   "industries": [
+    "Other"
+   ],
+   "deal": {
+    "acquirer": "CMA",
+    "target": "TestLink UK",
+    "type": "acquisition",
+    "stage": "announced",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4684363-brinks-offloads-notemachinetestlink-uk-to-receive-cma-approval-for-ncr-atleos?source=feed_tag_m_a"
+    }
+   ],
+   "firms": [],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1860,
+   "headline": "Olin and Huntsman Announce Expected January 4 Closing Date for Merger",
+   "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
+   "category": "Other",
+   "industries": [
+    "Other"
+   ],
+   "deal": {
+    "acquirer": "Olin",
+    "target": "Huntsman Announce Expected January 4 Closing Date",
+    "type": "merger",
+    "stage": "announced",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+    }
+   ],
+   "firms": [],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1859,
+   "headline": "Plamondon Hospitality Partners Expands Statewide Footprint With First Eastern Shore Acquisition",
+   "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html",
+   "category": "Consumer & Retail",
+   "industries": [
+    "Consumer & Retail"
+   ],
+   "deal": {
+    "acquirer": "Plamondon Hospitality",
+    "target": "First Eastern Shore",
+    "type": "acquisition",
+    "stage": "announced",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html"
+    }
+   ],
+   "firms": [
+    {
+     "name": "Plamondon Hospitality Partners",
+     "slug": null
+    }
+   ],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1852,
+   "headline": "UK Closes on Hottest Year With More Extremes Forecast for 2027",
+   "url": "https://www.insurancejournal.com/news/international/2026/12/18/896371.htm",
+   "category": "Insurance",
+   "industries": [
+    "Insurance"
+   ],
+   "deal": {
+    "acquirer": null,
+    "target": "Hottest Year",
+    "type": "acquisition",
+    "stage": "completed",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/18/896371.htm"
+    }
+   ],
+   "firms": [
+    {
+     "name": "Met Office",
+     "slug": null
+    }
+   ],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  },
+  {
+   "cluster_id": 1866,
+   "headline": "Byline Bancorp to buy F.N.B.C. of La Grange in $66.5M all-stock deal",
+   "url": "https://seekingalpha.com/news/4684200-byline-bancorp-to-buy-fnbc-of-la-grange-in-665m-all-stock-deal?source=feed_tag_m_a",
+   "category": "Banking",
+   "industries": [
+    "Banking"
+   ],
+   "deal": {
+    "acquirer": "Byline Bancorp",
+    "target": "F.N.B.C. of La Grange",
+    "type": "acquisition",
+    "stage": "announced",
+    "value_usd": 66500000.0
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4684200-byline-bancorp-to-buy-fnbc-of-la-grange-in-665m-all-stock-deal?source=feed_tag_m_a"
+    }
+   ],
+   "firms": [],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  }
+ ],
+ "more": [],
+ "window_start": "2026-12-18T06:05:45Z",
+ "last_good_digest": null,
+ "footer_note": "Summaries written with Claude from outlet headlines."
+}

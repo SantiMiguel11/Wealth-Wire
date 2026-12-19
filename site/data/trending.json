@@ -1,0 +1,112 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-19T06:05:45Z",
+ "days": 7,
+ "firms": [
+  {
+   "name": "Accel-kkr",
+   "slug": "accel-kkr-156498",
+   "crd": "156498",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Adaptive Wealth Engineering",
+   "slug": "adaptive-wealth-engineering-111243",
+   "crd": "111243",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Asia Pacific Financial Management Group",
+   "slug": "asia-pacific-financial-management-group-32338",
+   "crd": "32338",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Avance Investment Management",
+   "slug": "avance-investment-management-310749",
+   "crd": "310749",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Bernhard Capital Partners Management",
+   "slug": "bernhard-capital-partners-management-168155",
+   "crd": "168155",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Boca Wealth Advisors",
+   "slug": "boca-wealth-advisors-108038",
+   "crd": "108038",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Bryn Mawr Trust Advisors",
+   "slug": "bryn-mawr-trust-advisors-285359",
+   "crd": "285359",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Cerberus Capital Management",
+   "slug": "cerberus-capital-management-152175",
+   "crd": "152175",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Cetera Investment Advisers",
+   "slug": "cetera-investment-advisers-105644",
+   "crd": "105644",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Cetera Planning Partners",
+   "slug": "cetera-planning-partners-129625",
+   "crd": "129625",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Creative Planning",
+   "slug": "creative-planning-105348",
+   "crd": "105348",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Cresset Asset Management",
+   "slug": "cresset-asset-management-288566",
+   "crd": "288566",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Cyndeo Wealth Partners",
+   "slug": "cyndeo-wealth-partners-307781",
+   "crd": "307781",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Dominus Capital Management",
+   "slug": "dominus-capital-management-156885",
+   "crd": "156885",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Elevation Point Wealth Partners",
+   "slug": "elevation-point-wealth-partners-137068",
+   "crd": "137068",
+   "verified": true,
+   "stories": 1
+  }
+ ]
+}
