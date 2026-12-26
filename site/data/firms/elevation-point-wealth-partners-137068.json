@@ -1,0 +1,119 @@
+{
+ "schema_version": 1,
+ "slug": "elevation-point-wealth-partners-137068",
+ "name": "Elevation Point Wealth Partners",
+ "legal_name": "Elevation Point Wealth Partners",
+ "crd": "137068",
+ "sec_number": "801-65068",
+ "city": "Denver",
+ "state": "CO",
+ "sec_aum_usd": 8290502368.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/137068",
+ "stories": [
+  {
+   "cluster_id": 1773,
+   "headline": "Elevation Point Takes Stake in $500M Pennsylvania RIA",
+   "url": "https://www.wealthmanagement.com/ria-news/elevation-point-takes-stake-in-tower-wealth-partners",
+   "category": "Wealth Management & RIAs",
+   "last_published": "2026-12-15T20:39:46Z",
+   "outlet_count": 2,
+   "sources": [
+    {
+     "name": "WealthManagement.com",
+     "url": "https://www.wealthmanagement.com/ria-news/elevation-point-takes-stake-in-tower-wealth-partners"
+    },
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/ria-news/elevation-point-takes-minority-stake-in-500m-pennsylvania-ria/269503"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1273,
+   "headline": "Merchant Takes Stake in Elevation Point as Emigrant Exits",
+   "url": "https://www.wealthmanagement.com/ria-news/merchant-takes-stake-in-elevation-point-as-emigrant-exits",
+   "category": "Wealth Management & RIAs",
+   "last_published": "2026-11-09T11:00:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "WealthManagement.com",
+     "url": "https://www.wealthmanagement.com/ria-news/merchant-takes-stake-in-elevation-point-as-emigrant-exits"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1773,
+   "date": "2026-12-15T11:00:00Z",
+   "headline": "Elevation Point Takes Stake in $500M Pennsylvania RIA",
+   "acquirer": {
+    "name": "Elevation Point",
+    "slug": "elevation-point-wealth-partners-137068",
+    "crd": "137068"
+   },
+   "target": {
+    "name": null,
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": 500000000.0,
+   "target_aum_source": "headline",
+   "deal_type": "stake",
+   "confidence": "low",
+   "note": "target not named in the headline",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Wealth Management & RIAs"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "WealthManagement.com",
+     "url": "https://www.wealthmanagement.com/ria-news/elevation-point-takes-stake-in-tower-wealth-partners"
+    },
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/ria-news/elevation-point-takes-minority-stake-in-500m-pennsylvania-ria/269503"
+    }
+   ],
+   "role": "acquirer"
+  },
+  {
+   "cluster_id": 1273,
+   "date": "2026-11-09T11:00:00Z",
+   "headline": "Merchant Takes Stake in Elevation Point as Emigrant Exits",
+   "acquirer": {
+    "name": "Merchant",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Elevation Point",
+    "slug": "elevation-point-wealth-partners-137068",
+    "crd": "137068"
+   },
+   "target_aum_usd": 8290502368.0,
+   "target_aum_source": "sec",
+   "deal_type": "stake",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Wealth Management & RIAs"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "WealthManagement.com",
+     "url": "https://www.wealthmanagement.com/ria-news/merchant-takes-stake-in-elevation-point-as-emigrant-exits"
+    }
+   ],
+   "role": "target"
+  }
+ ]
+}

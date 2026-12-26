@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "warburg-pincus-156945",
+ "name": "Warburg Pincus",
+ "legal_name": "Warburg Pincus",
+ "crd": "156945",
+ "sec_number": "801-73264",
+ "city": "New York",
+ "state": "NY",
+ "sec_aum_usd": 108658034720.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/156945",
+ "stories": [
+  {
+   "cluster_id": 1869,
+   "headline": "Progressive to Buy Fetch Pet Insurance for $1.2 Billion",
+   "url": "https://www.insurancejournal.com/news/national/2026/12/18/896490.htm",
+   "category": "Insurance",
+   "last_published": "2026-12-18T16:08:45Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/national/2026/12/18/896490.htm"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "des-moines-investments-146322",
+ "name": "Des Moines Investments",
+ "legal_name": "Des Moines Investments",
+ "crd": "146322",
+ "sec_number": "801-122812",
+ "city": "Des Moines",
+ "state": "IA",
+ "sec_aum_usd": 246000000.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/146322",
+ "stories": [
+  {
+   "cluster_id": 1924,
+   "headline": "Active Interest Media Acquires Annie's Attic Brands and Assets, Establishes Fiber Arts & Crafts Group",
+   "url": "https://www.prnewswire.com/news-releases/active-interest-media-acquires-annies-attic-brands-and-assets-establishes-fiber-arts--crafts-group-302974582.html",
+   "category": "Media & Telecom",
+   "last_published": "2026-12-23T21:48:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/active-interest-media-acquires-annies-attic-brands-and-assets-establishes-fiber-arts--crafts-group-302974582.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "arclight-capital-partners-161228",
+ "name": "Arclight Capital Partners",
+ "legal_name": "Arclight Capital Partners",
+ "crd": "161228",
+ "sec_number": "801-73402",
+ "city": "Boston",
+ "state": "MA",
+ "sec_aum_usd": 13544705540.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/161228",
+ "stories": [
+  {
+   "cluster_id": 1908,
+   "headline": "ArcLight and North Carolina Investment Authority Acquire 65% Interest in $3.4 Billion U.S. Hydroelectric Portfolio",
+   "url": "https://www.prnewswire.com/news-releases/arclight-and-north-carolina-investment-authority-acquire-65-interest-in-3-4-billion-us-hydroelectric-portfolio-302973896.html",
+   "category": "Energy & Utilities",
+   "last_published": "2026-12-22T22:00:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/arclight-and-north-carolina-investment-authority-acquire-65-interest-in-3-4-billion-us-hydroelectric-portfolio-302973896.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

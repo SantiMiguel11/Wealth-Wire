@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "first-principles-group-322950",
+ "name": "First Principles Group",
+ "legal_name": "First Principles Group Management",
+ "crd": "322950",
+ "sec_number": "801-130840",
+ "city": "San Francisco",
+ "state": "CA",
+ "sec_aum_usd": 1636018564.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/322950",
+ "stories": [
+  {
+   "cluster_id": 1915,
+   "headline": "First Principles Tech Acquires PAIRIN, Strengthening Its AI-Native Workforce Development Offerings",
+   "url": "https://www.prnewswire.com/news-releases/first-principles-tech-acquires-pairin-strengthening-its-ai-native-workforce-development-offerings-302974061.html",
+   "category": "Technology",
+   "last_published": "2026-12-23T13:47:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/first-principles-tech-acquires-pairin-strengthening-its-ai-native-workforce-development-offerings-302974061.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

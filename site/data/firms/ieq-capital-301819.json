@@ -1,0 +1,64 @@
+{
+ "schema_version": 1,
+ "slug": "ieq-capital-301819",
+ "name": "Ieq Capital",
+ "legal_name": "Ieq Capital",
+ "crd": "301819",
+ "sec_number": "801-115278",
+ "city": "Foster City",
+ "state": "CA",
+ "sec_aum_usd": 56765635111.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/301819",
+ "stories": [
+  {
+   "cluster_id": 1766,
+   "headline": "IEQ Capital Announces Acquisition of RiskBridge Advisors",
+   "url": "https://www.prnewswire.com/news-releases/ieq-capital-announces-acquisition-of-riskbridge-advisors-302967365.html",
+   "category": "Wealth Management & RIAs",
+   "last_published": "2026-12-15T17:00:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/ieq-capital-announces-acquisition-of-riskbridge-advisors-302967365.html"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1766,
+   "date": "2026-12-15T17:00:00Z",
+   "headline": "IEQ Capital Announces Acquisition of RiskBridge Advisors",
+   "acquirer": {
+    "name": "IEQ Capital",
+    "slug": "ieq-capital-301819",
+    "crd": "301819"
+   },
+   "target": {
+    "name": "RiskBridge Advisors",
+    "slug": "riskbridge-advisors-310396",
+    "crd": "310396"
+   },
+   "target_aum_usd": 898316004.0,
+   "target_aum_source": "sec",
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Wealth Management & RIAs"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/ieq-capital-announces-acquisition-of-riskbridge-advisors-302967365.html"
+    }
+   ],
+   "role": "acquirer"
+  }
+ ]
+}

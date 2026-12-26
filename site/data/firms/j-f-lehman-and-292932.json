@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "j-f-lehman-and-292932",
+ "name": "J.F. Lehman and",
+ "legal_name": "J.F. Lehman and",
+ "crd": "292932",
+ "sec_number": "801-112716",
+ "city": "New York",
+ "state": "NY",
+ "sec_aum_usd": 9006926647.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/292932",
+ "stories": [
+  {
+   "cluster_id": 1750,
+   "headline": "J.F. Lehman & Company Completes Acquisition of BNL Industries",
+   "url": "https://www.prnewswire.com/news-releases/jf-lehman--company-completes-acquisition-of-bnl-industries-302965977.html",
+   "category": "Private Equity & Asset Management",
+   "last_published": "2026-12-14T14:15:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/jf-lehman--company-completes-acquisition-of-bnl-industries-302965977.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

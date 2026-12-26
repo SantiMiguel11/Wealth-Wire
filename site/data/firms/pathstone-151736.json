@@ -1,0 +1,34 @@
+{
+ "schema_version": 1,
+ "slug": "pathstone-151736",
+ "name": "Pathstone",
+ "legal_name": "Pathstone Family Office",
+ "crd": "151736",
+ "sec_number": "801-70776",
+ "city": "Englewood",
+ "state": "NJ",
+ "sec_aum_usd": 110295873738.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/151736",
+ "stories": [
+  {
+   "cluster_id": 1836,
+   "headline": "Pathstone Expands Texas Presence Through Acquisition of Meridian Wealth Advisors",
+   "url": "https://www.prnewswire.com/news-releases/pathstone-expands-texas-presence-through-acquisition-of-meridian-wealth-advisors-302970824.html",
+   "category": "Investment Banking",
+   "last_published": "2026-12-17T20:57:37Z",
+   "outlet_count": 2,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/pathstone-expands-texas-presence-through-acquisition-of-meridian-wealth-advisors-302970824.html"
+    },
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/ria-news/pathstone-acquisition-adds-2b-meridian-its-third-austin-ria-deal/269549"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

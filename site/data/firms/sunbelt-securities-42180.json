@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "sunbelt-securities-42180",
+ "name": "Sunbelt Securities",
+ "legal_name": "Sunbelt Securities",
+ "crd": "42180",
+ "sec_number": "801-71479",
+ "city": "Houston",
+ "state": "TX",
+ "sec_aum_usd": 2640113505.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/42180",
+ "stories": [
+  {
+   "cluster_id": 1872,
+   "headline": "Sunbelt Solomon Acquires IOM Components, Adding Systems Integration and Engineered Power Distribution Capabilities",
+   "url": "https://www.prnewswire.com/news-releases/sunbelt-solomon-acquires-iom-components-adding-systems-integration-and-engineered-power-distribution-capabilities-302973013.html",
+   "category": "Energy & Utilities",
+   "last_published": "2026-12-21T17:56:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/sunbelt-solomon-acquires-iom-components-adding-systems-integration-and-engineered-power-distribution-capabilities-302973013.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

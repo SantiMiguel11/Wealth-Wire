@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "harbour-investments-19258",
+ "name": "Harbour Investments",
+ "legal_name": "Harbour Investments",
+ "crd": "19258",
+ "sec_number": "801-29185",
+ "city": "Madison",
+ "state": "WI",
+ "sec_aum_usd": 9599102688.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/19258",
+ "stories": [
+  {
+   "cluster_id": 1870,
+   "headline": "Harbour Group's Symmons Acquires Seachrome",
+   "url": "https://www.prnewswire.com/news-releases/harbour-groups-symmons-acquires-seachrome-302972994.html",
+   "category": "Media & Telecom",
+   "last_published": "2026-12-21T19:17:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/harbour-groups-symmons-acquires-seachrome-302972994.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

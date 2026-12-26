@@ -1,0 +1,112 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-26T07:10:54Z",
+ "days": 7,
+ "firms": [
+  {
+   "name": "Arcline Investment Management",
+   "slug": "arcline-investment-management-299352",
+   "crd": "299352",
+   "verified": true,
+   "stories": 2
+  },
+  {
+   "name": "Acon Equity Management",
+   "slug": "acon-equity-management-159517",
+   "crd": "159517",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Arclight Capital Partners",
+   "slug": "arclight-capital-partners-161228",
+   "crd": "161228",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Ares Management",
+   "slug": "ares-management-130074",
+   "crd": "130074",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Checketts Partners Investment Management",
+   "slug": "checketts-partners-investment-management-161204",
+   "crd": "161204",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Des Moines Investments",
+   "slug": "des-moines-investments-146322",
+   "crd": "146322",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Dupont Capital Management",
+   "slug": "dupont-capital-management-107145",
+   "crd": "107145",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "First Principles Group",
+   "slug": "first-principles-group-322950",
+   "crd": "322950",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Futura Asset Advisors",
+   "slug": "futura-asset-advisors-136285",
+   "crd": "136285",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Gallagher Fiduciary Advisors",
+   "slug": "gallagher-fiduciary-advisors-146509",
+   "crd": "146509",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Gtcr",
+   "slug": "gtcr-159545",
+   "crd": "159545",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Harbour Investments",
+   "slug": "harbour-investments-19258",
+   "crd": "19258",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Haveli Investment Management",
+   "slug": "haveli-investment-management-316470",
+   "crd": "316470",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "Hellman & Friedman",
+   "slug": "hellman-friedman-158614",
+   "crd": "158614",
+   "verified": true,
+   "stories": 1
+  },
+  {
+   "name": "LDR Capital Management",
+   "slug": "ldr-capital-management-162329",
+   "crd": "162329",
+   "verified": true,
+   "stories": 1
+  }
+ ]
+}

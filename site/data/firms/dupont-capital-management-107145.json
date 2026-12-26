@@ -1,0 +1,73 @@
+{
+ "schema_version": 1,
+ "slug": "dupont-capital-management-107145",
+ "name": "Dupont Capital Management",
+ "legal_name": "Dupont Capital Management",
+ "crd": "107145",
+ "sec_number": "801-44730",
+ "city": "Wilmington",
+ "state": "DE",
+ "sec_aum_usd": 10091951000.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/107145",
+ "stories": [
+  {
+   "cluster_id": 1878,
+   "headline": "DuPont to Acquire Nelipak® Healthcare Packaging",
+   "url": "https://www.prnewswire.com/news-releases/dupont-to-acquire-nelipak-healthcare-packaging-302972350.html",
+   "category": "Healthcare & Life Sciences",
+   "last_published": "2026-12-21T11:07:55Z",
+   "outlet_count": 2,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/dupont-to-acquire-nelipak-healthcare-packaging-302972350.html"
+    },
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4684964-dupont-to-acquire-nelipak-healthcare-packaging-for-163b-from-kohlberg?source=feed_tag_m_a"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1878,
+   "date": "2026-12-21T11:00:00Z",
+   "headline": "DuPont to Acquire Nelipak® Healthcare Packaging",
+   "acquirer": {
+    "name": "DuPont",
+    "slug": "dupont-capital-management-107145",
+    "crd": "107145"
+   },
+   "target": {
+    "name": "Healthcare Packaging",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": 1625000000.0,
+   "industries": [
+    "Healthcare & Life Sciences",
+    "Industrials"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/dupont-to-acquire-nelipak-healthcare-packaging-302972350.html"
+    },
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4684964-dupont-to-acquire-nelipak-healthcare-packaging-for-163b-from-kohlberg?source=feed_tag_m_a"
+    }
+   ],
+   "role": "acquirer"
+  }
+ ]
+}

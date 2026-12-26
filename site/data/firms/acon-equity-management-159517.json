@@ -1,0 +1,64 @@
+{
+ "schema_version": 1,
+ "slug": "acon-equity-management-159517",
+ "name": "Acon Equity Management",
+ "legal_name": "Acon Equity Management",
+ "crd": "159517",
+ "sec_number": "801-74406",
+ "city": "Washington",
+ "state": "DC",
+ "sec_aum_usd": 4165343441.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/159517",
+ "stories": [
+  {
+   "cluster_id": 1879,
+   "headline": "Mangoceuticals signs letter of intent to acquire ACON subsidiary",
+   "url": "https://seekingalpha.com/news/4685165-mangoceuticals-signs-letter-of-intent-to-acquire-acon-subsidiary?source=feed_tag_m_a",
+   "category": "Other",
+   "last_published": "2026-12-21T15:18:56Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4685165-mangoceuticals-signs-letter-of-intent-to-acquire-acon-subsidiary?source=feed_tag_m_a"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1879,
+   "date": "2026-12-21T15:18:56Z",
+   "headline": "Mangoceuticals signs letter of intent to acquire ACON subsidiary",
+   "acquirer": {
+    "name": null,
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "ACON",
+    "slug": "acon-equity-management-159517",
+    "crd": "159517"
+   },
+   "target_aum_usd": 4165343441.0,
+   "target_aum_source": "sec",
+   "deal_type": "acquisition",
+   "confidence": "low",
+   "note": "acquirer not named in the headline",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Other"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4685165-mangoceuticals-signs-letter-of-intent-to-acquire-acon-subsidiary?source=feed_tag_m_a"
+    }
+   ],
+   "role": "target"
+  }
+ ]
+}

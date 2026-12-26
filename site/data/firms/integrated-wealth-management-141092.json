@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "integrated-wealth-management-141092",
+ "name": "Integrated Wealth Management",
+ "legal_name": "Integrated Wealth Management",
+ "crd": "141092",
+ "sec_number": "801-128851",
+ "city": "Uniontown",
+ "state": "OH",
+ "sec_aum_usd": 254065547.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/141092",
+ "stories": [
+  {
+   "cluster_id": 1804,
+   "headline": "Creative Planning Acquires San Jose-Based Potentia Wealth, Expanding Integrated Wealth Management for Bay Area Families",
+   "url": "https://www.prnewswire.com/news-releases/creative-planning-acquires-san-jose-based-potentia-wealth-expanding-integrated-wealth-management-for-bay-area-families-302969394.html",
+   "category": "Wealth Management & RIAs",
+   "last_published": "2026-12-16T14:33:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/creative-planning-acquires-san-jose-based-potentia-wealth-expanding-integrated-wealth-management-for-bay-area-families-302969394.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}
