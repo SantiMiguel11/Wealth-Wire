@@ -1,0 +1,73 @@
+{
+ "schema_version": 1,
+ "slug": "meridian-wealth-advisors-282609",
+ "name": "Meridian Wealth Advisors",
+ "legal_name": "Meridian Wealth Advisors",
+ "crd": "282609",
+ "sec_number": "801-107344",
+ "city": "Austin",
+ "state": "TX",
+ "sec_aum_usd": 1737910247.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/282609",
+ "stories": [
+  {
+   "cluster_id": 1836,
+   "headline": "Pathstone Expands Texas Presence Through Acquisition of Meridian Wealth Advisors",
+   "url": "https://www.prnewswire.com/news-releases/pathstone-expands-texas-presence-through-acquisition-of-meridian-wealth-advisors-302970824.html",
+   "category": "Investment Banking",
+   "last_published": "2026-12-17T20:57:37Z",
+   "outlet_count": 2,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/pathstone-expands-texas-presence-through-acquisition-of-meridian-wealth-advisors-302970824.html"
+    },
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/ria-news/pathstone-acquisition-adds-2b-meridian-its-third-austin-ria-deal/269549"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1836,
+   "date": "2026-12-17T14:00:00Z",
+   "headline": "Pathstone Expands Texas Presence Through Acquisition of Meridian Wealth Advisors",
+   "acquirer": {
+    "name": "Expands Texas Presence",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Meridian Wealth Advisors",
+    "slug": "meridian-wealth-advisors-282609",
+    "crd": "282609"
+   },
+   "target_aum_usd": 1737910247.0,
+   "target_aum_source": "sec",
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Investment Banking",
+    "Wealth Management & RIAs"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/pathstone-expands-texas-presence-through-acquisition-of-meridian-wealth-advisors-302970824.html"
+    },
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/ria-news/pathstone-acquisition-adds-2b-meridian-its-third-austin-ria-deal/269549"
+    }
+   ],
+   "role": "target"
+  }
+ ]
+}

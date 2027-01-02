@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "dominus-capital-management-156885",
+ "name": "Dominus Capital Management",
+ "legal_name": "Dominus Capital Management",
+ "crd": "156885",
+ "sec_number": "801-73269",
+ "city": "New York",
+ "state": "NY",
+ "sec_aum_usd": 1673513037.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/156885",
+ "stories": [
+  {
+   "cluster_id": 1807,
+   "headline": "Lockmasters Announces Acquisition of Mayflower",
+   "url": "https://www.prnewswire.com/news-releases/lockmasters-announces-acquisition-of-mayflower-302968654.html",
+   "category": "Private Equity & Asset Management",
+   "last_published": "2026-12-16T14:00:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/lockmasters-announces-acquisition-of-mayflower-302968654.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

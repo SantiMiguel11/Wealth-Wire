@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "legacy-partners-159473",
+ "name": "Legacy Partners",
+ "legal_name": "Legacy Partners",
+ "crd": "159473",
+ "sec_number": "801-72850",
+ "city": "Los Angeles",
+ "state": "CA",
+ "sec_aum_usd": 777914505.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/159473",
+ "stories": [
+  {
+   "cluster_id": 1871,
+   "headline": "Centroid to Sell TaylorMade to Group Led by Cynosure | Checketts Sports Capital, Entrada Legacy Partners, Main Street Advisors, and Bolt Ventures",
+   "url": "https://www.prnewswire.com/news-releases/centroid-to-sell-taylormade-to-group-led-by-cynosure--checketts-sports-capital-entrada-legacy-partners-main-street-advisors-and-bolt-ventures-302973045.html",
+   "category": "Other",
+   "last_published": "2026-12-21T18:29:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/centroid-to-sell-taylormade-to-group-led-by-cynosure--checketts-sports-capital-entrada-legacy-partners-main-street-advisors-and-bolt-ventures-302973045.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "meritage-group-142622",
+ "name": "Meritage Group",
+ "legal_name": "Meritage Group",
+ "crd": "142622",
+ "sec_number": "801-67394",
+ "city": "San Francisco",
+ "state": "CA",
+ "sec_aum_usd": 14093814844.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/142622",
+ "stories": [
+  {
+   "cluster_id": 1892,
+   "headline": "THE WENDY'S COMPANY TO ACQUIRE 163 MERITAGE RESTAURANTS",
+   "url": "https://www.prnewswire.com/news-releases/the-wendys-company-to-acquire-163-meritage-restaurants-302973686.html",
+   "category": "Consumer & Retail",
+   "last_published": "2026-12-22T14:15:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/the-wendys-company-to-acquire-163-meritage-restaurants-302973686.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

@@ -1,0 +1,41 @@
+{
+ "schema_version": 1,
+ "date": "2027-01-01",
+ "generated_at": "2027-01-02T07:40:38Z",
+ "ai": false,
+ "opener": null,
+ "items": [
+  {
+   "cluster_id": 1955,
+   "headline": "RxWellness Spine & Health Begins National Expansion With Acquisition of Olympia Chiropractic & Physical Therapy, Adding Four Chicago Clinics",
+   "url": "https://www.prnewswire.com/news-releases/rxwellness-spine--health-begins-national-expansion-with-acquisition-of-olympia-chiropractic--physical-therapy-adding-four-chicago-clinics-302975779.html",
+   "category": "Healthcare & Life Sciences",
+   "industries": [
+    "Healthcare & Life Sciences"
+   ],
+   "deal": {
+    "acquirer": "Begins National Expansion",
+    "target": "Olympia Chiropractic & Physical Therapy",
+    "type": "acquisition",
+    "stage": "announced",
+    "value_usd": null
+   },
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/rxwellness-spine--health-begins-national-expansion-with-acquisition-of-olympia-chiropractic--physical-therapy-adding-four-chicago-clinics-302975779.html"
+    }
+   ],
+   "firms": [],
+   "aum_usd": null,
+   "aum_source": null,
+   "summary": null,
+   "why_it_matters": null
+  }
+ ],
+ "more": [],
+ "window_start": "2027-01-01T07:40:38Z",
+ "last_good_digest": null,
+ "footer_note": "Summaries written with Claude from outlet headlines."
+}

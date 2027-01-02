@@ -1,0 +1,64 @@
+{
+ "schema_version": 1,
+ "slug": "langan-financial-group-342937",
+ "name": "Langan Financial Group",
+ "legal_name": "Langan Financial Group",
+ "crd": "342937",
+ "sec_number": "801-136832",
+ "city": "Camp Hill",
+ "state": "PA",
+ "sec_aum_usd": 441032960.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/342937",
+ "stories": [
+  {
+   "cluster_id": 1828,
+   "headline": "Langan Acquires Airport Design Consultants, Inc",
+   "url": "https://www.prnewswire.com/news-releases/langan-acquires-airport-design-consultants-inc-302970400.html",
+   "category": "Industrials",
+   "last_published": "2026-12-17T15:00:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/langan-acquires-airport-design-consultants-inc-302970400.html"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1828,
+   "date": "2026-12-17T15:00:00Z",
+   "headline": "Langan Acquires Airport Design Consultants, Inc",
+   "acquirer": {
+    "name": "Langan",
+    "slug": "langan-financial-group-342937",
+    "crd": "342937"
+   },
+   "target": {
+    "name": "Airport Design Consultants",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Industrials"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/langan-acquires-airport-design-consultants-inc-302970400.html"
+    }
+   ],
+   "role": "acquirer"
+  }
+ ]
+}

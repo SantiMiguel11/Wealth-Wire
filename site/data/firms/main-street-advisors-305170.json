@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "main-street-advisors-305170",
+ "name": "Main Street Advisors",
+ "legal_name": "Msa Advisors",
+ "crd": "305170",
+ "sec_number": "801-117239",
+ "city": "Santa Monica",
+ "state": "CA",
+ "sec_aum_usd": 9647018829.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/305170",
+ "stories": [
+  {
+   "cluster_id": 1871,
+   "headline": "Centroid to Sell TaylorMade to Group Led by Cynosure | Checketts Sports Capital, Entrada Legacy Partners, Main Street Advisors, and Bolt Ventures",
+   "url": "https://www.prnewswire.com/news-releases/centroid-to-sell-taylormade-to-group-led-by-cynosure--checketts-sports-capital-entrada-legacy-partners-main-street-advisors-and-bolt-ventures-302973045.html",
+   "category": "Other",
+   "last_published": "2026-12-21T18:29:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/centroid-to-sell-taylormade-to-group-led-by-cynosure--checketts-sports-capital-entrada-legacy-partners-main-street-advisors-and-bolt-ventures-302973045.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

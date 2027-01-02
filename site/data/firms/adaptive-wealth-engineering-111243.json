@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "adaptive-wealth-engineering-111243",
+ "name": "Adaptive Wealth Engineering",
+ "legal_name": "Summit Portfolio Management",
+ "crd": "111243",
+ "sec_number": "801-46423",
+ "city": "Las Vegas",
+ "state": "NV",
+ "sec_aum_usd": 213976612.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/111243",
+ "stories": [
+  {
+   "cluster_id": 1782,
+   "headline": "Briar Capital Management Acquires $232 Million Summit Portfolio, 956 Class A Apartments in Lexington and Hampton Roads",
+   "url": "https://www.prnewswire.com/news-releases/briar-capital-management-acquires-232-million-summit-portfolio-956-class-a-apartments-in-lexington-and-hampton-roads-302968407.html",
+   "category": "Industrials",
+   "last_published": "2026-12-16T16:00:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/briar-capital-management-acquires-232-million-summit-portfolio-956-class-a-apartments-in-lexington-and-hampton-roads-302968407.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "bernhard-capital-partners-management-168155",
+ "name": "Bernhard Capital Partners Management",
+ "legal_name": "Bernhard Capital Partners Management",
+ "crd": "168155",
+ "sec_number": "801-80105",
+ "city": "Baton Rouge",
+ "state": "LA",
+ "sec_aum_usd": 6578702870.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/168155",
+ "stories": [
+  {
+   "cluster_id": 1856,
+   "headline": "Stonepeak and Bernhard Complete Acquisition of Cleco",
+   "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html",
+   "category": "Other",
+   "last_published": "2026-12-18T15:00:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "marsh-agency-wealth-advisors-155426",
+ "name": "Marsh Agency Wealth Advisors",
+ "legal_name": "Marsh Agency Wealth Advisors",
+ "crd": "155426",
+ "sec_number": "801-71975",
+ "city": "Conshohocken",
+ "state": "PA",
+ "sec_aum_usd": 787818303.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/155426",
+ "stories": [
+  {
+   "cluster_id": 1160,
+   "headline": "Marsh Acquires Marine and Yacht Specialist Triton Agency",
+   "url": "https://www.insurancejournal.com/news/east/2026/11/02/891196.htm",
+   "category": "Insurance",
+   "last_published": "2026-11-02T17:01:35Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/east/2026/11/02/891196.htm"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

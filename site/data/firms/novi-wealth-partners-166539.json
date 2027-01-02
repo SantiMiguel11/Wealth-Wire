@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "novi-wealth-partners-166539",
+ "name": "Novi Wealth Partners",
+ "legal_name": "Private Wealth Management Group",
+ "crd": "166539",
+ "sec_number": "801-77565",
+ "city": "Princeton",
+ "state": "NJ",
+ "sec_aum_usd": 612775760.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/166539",
+ "stories": [
+  {
+   "cluster_id": 1758,
+   "headline": "One Stop Systems buys Novi Space for $32M",
+   "url": "https://seekingalpha.com/news/4682077-one-stop-systems-buys-novi-space-for-32m?source=feed_tag_m_a",
+   "category": "Other",
+   "last_published": "2026-12-14T13:06:57Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4682077-one-stop-systems-buys-novi-space-for-32m?source=feed_tag_m_a"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

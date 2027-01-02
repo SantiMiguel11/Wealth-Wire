@@ -1,0 +1,72 @@
+{
+ "schema_version": 1,
+ "slug": "cetera-investment-advisers-105644",
+ "name": "Cetera Investment Advisers",
+ "legal_name": "Cetera Investment Advisers",
+ "crd": "105644",
+ "sec_number": "801-20406",
+ "city": "Schaumburg",
+ "state": "IL",
+ "sec_aum_usd": 256813748739.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/105644",
+ "stories": [
+  {
+   "cluster_id": 1837,
+   "headline": "Cetera Acquires Financial Directions Group Overseeing Approximately $580 Million in AUA, Expanding Cetera's Employee-Advisor RIA",
+   "url": "https://www.prnewswire.com/news-releases/cetera-acquires-financial-directions-group-overseeing-approximately-580-million-in-aua-expanding-ceteras-employee-advisor-ria-302970022.html",
+   "category": "Wealth Management & RIAs",
+   "last_published": "2026-12-17T14:04:42Z",
+   "outlet_count": 2,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/cetera-acquires-financial-directions-group-overseeing-approximately-580-million-in-aua-expanding-ceteras-employee-advisor-ria-302970022.html"
+    },
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/independent-broker-dealers/cetera-adds-580m-financial-directions-group-to-employee-advisor-ria/269538"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1837,
+   "date": "2026-12-17T13:05:00Z",
+   "headline": "Cetera Acquires Financial Directions Group Overseeing Approximately $580 Million in AUA, Expanding Cetera's Employee-Advisor RIA",
+   "acquirer": {
+    "name": "Cetera",
+    "slug": "cetera-investment-advisers-105644",
+    "crd": "105644"
+   },
+   "target": {
+    "name": "580 Million",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Wealth Management & RIAs"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/cetera-acquires-financial-directions-group-overseeing-approximately-580-million-in-aua-expanding-ceteras-employee-advisor-ria-302970022.html"
+    },
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/independent-broker-dealers/cetera-adds-580m-financial-directions-group-to-employee-advisor-ria/269538"
+    }
+   ],
+   "role": "acquirer"
+  }
+ ]
+}

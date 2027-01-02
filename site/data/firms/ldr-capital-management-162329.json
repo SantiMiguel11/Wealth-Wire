@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "ldr-capital-management-162329",
+ "name": "LDR Capital Management",
+ "legal_name": "LDR Capital Management",
+ "crd": "162329",
+ "sec_number": "801-75986",
+ "city": "New York",
+ "state": "NY",
+ "sec_aum_usd": 397152309.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/162329",
+ "stories": [
+  {
+   "cluster_id": 1891,
+   "headline": "LDR Partners Acquires Rosa Operating, Nationwide Manufacturer of TEKtube® Boiler and Heat-Exchanger Tubing",
+   "url": "https://www.prnewswire.com/news-releases/ldr-partners-acquires-rosa-operating-nationwide-manufacturer-of-tektube-boiler-and-heat-exchanger-tubing-302973764.html",
+   "category": "Industrials",
+   "last_published": "2026-12-22T16:45:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/ldr-partners-acquires-rosa-operating-nationwide-manufacturer-of-tektube-boiler-and-heat-exchanger-tubing-302973764.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

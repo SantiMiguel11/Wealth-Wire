@@ -1,0 +1,65 @@
+{
+ "schema_version": 1,
+ "slug": "terracap-management-169695",
+ "name": "Terracap Management",
+ "legal_name": "Terracap Management",
+ "crd": "169695",
+ "sec_number": "801-78909",
+ "city": "Naples",
+ "state": "FL",
+ "sec_aum_usd": 1439091537.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/169695",
+ "stories": [
+  {
+   "cluster_id": 1876,
+   "headline": "TerraCap Management Acquires ~65k SF Industrial Property in Fort Lauderdale, FL",
+   "url": "https://www.prnewswire.com/news-releases/terracap-management-acquires-65k-sf-industrial-property-in-fort-lauderdale-fl-302972096.html",
+   "category": "Industrials",
+   "last_published": "2026-12-21T13:37:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/terracap-management-acquires-65k-sf-industrial-property-in-fort-lauderdale-fl-302972096.html"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1876,
+   "date": "2026-12-21T13:37:00Z",
+   "headline": "TerraCap Management Acquires ~65k SF Industrial Property in Fort Lauderdale, FL",
+   "acquirer": {
+    "name": "TerraCap Management",
+    "slug": "terracap-management-169695",
+    "crd": "169695"
+   },
+   "target": {
+    "name": "65k SF Industrial Property",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Industrials",
+    "Real Estate"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/terracap-management-acquires-65k-sf-industrial-property-in-fort-lauderdale-fl-302972096.html"
+    }
+   ],
+   "role": "acquirer"
+  }
+ ]
+}

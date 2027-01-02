@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "cyndeo-wealth-partners-307781",
+ "name": "Cyndeo Wealth Partners",
+ "legal_name": "Cyndeo Wealth Partners",
+ "crd": "307781",
+ "sec_number": "801-118839",
+ "city": "St. Petersburg",
+ "state": "FL",
+ "sec_aum_usd": 3151489364.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/307781",
+ "stories": [
+  {
+   "cluster_id": 1814,
+   "headline": "RIA moves: True North buys $770M Houston firm; Cyndeo, Sequent hire",
+   "url": "https://www.investmentnews.com/ria-news/ria-moves-true-north-buys-770m-houston-firm-cyndeo-sequent-hire/269516",
+   "category": "Wealth Management & RIAs",
+   "last_published": "2026-12-16T15:03:09Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/ria-news/ria-moves-true-north-buys-770m-houston-firm-cyndeo-sequent-hire/269516"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

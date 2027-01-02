@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "endeavour-capital-160800",
+ "name": "Endeavour Capital",
+ "legal_name": "Dvsm",
+ "crd": "160800",
+ "sec_number": "801-73250",
+ "city": "Portland",
+ "state": "OR",
+ "sec_aum_usd": 1888425414.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/160800",
+ "stories": [
+  {
+   "cluster_id": 1792,
+   "headline": "First Majestic Silver to buy Endeavour Silver in $2.6B all-stock deal",
+   "url": "https://seekingalpha.com/news/4683191-first-majestic-silver-to-buy-endeavour-silver-in-2_6b-all-stock-deal?source=feed_tag_m_a",
+   "category": "Other",
+   "last_published": "2026-12-16T12:05:21Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4683191-first-majestic-silver-to-buy-endeavour-silver-in-2_6b-all-stock-deal?source=feed_tag_m_a"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

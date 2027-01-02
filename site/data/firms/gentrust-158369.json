@@ -1,0 +1,72 @@
+{
+ "schema_version": 1,
+ "slug": "gentrust-158369",
+ "name": "Gentrust",
+ "legal_name": "Gentrust",
+ "crd": "158369",
+ "sec_number": "801-72707",
+ "city": "Miami",
+ "state": "FL",
+ "sec_aum_usd": 5202073997.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/158369",
+ "stories": [
+  {
+   "cluster_id": 1762,
+   "headline": "Wealthspire acquires $6B GenTrust, deepening family office push",
+   "url": "https://www.investmentnews.com/ria-news/wealthspire-acquires-6b-gentrust-deepening-family-office-push/269470",
+   "category": "Wealth Management & RIAs",
+   "last_published": "2026-12-14T17:08:31Z",
+   "outlet_count": 2,
+   "sources": [
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/ria-news/wealthspire-acquires-6b-gentrust-deepening-family-office-push/269470"
+    },
+    {
+     "name": "WealthManagement.com",
+     "url": "https://www.wealthmanagement.com/ria-news/wealthspire-adds-gentrust-in-multi-family-office-push"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1762,
+   "date": "2026-12-14T16:42:38Z",
+   "headline": "Wealthspire acquires $6B GenTrust, deepening family office push",
+   "acquirer": {
+    "name": "Wealthspire",
+    "slug": "wealthspire-retirement-advisory-121254",
+    "crd": "121254"
+   },
+   "target": {
+    "name": "GenTrust",
+    "slug": "gentrust-158369",
+    "crd": "158369"
+   },
+   "target_aum_usd": 6000000000.0,
+   "target_aum_source": "headline",
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Wealth Management & RIAs"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/ria-news/wealthspire-acquires-6b-gentrust-deepening-family-office-push/269470"
+    },
+    {
+     "name": "WealthManagement.com",
+     "url": "https://www.wealthmanagement.com/ria-news/wealthspire-adds-gentrust-in-multi-family-office-push"
+    }
+   ],
+   "role": "target"
+  }
+ ]
+}

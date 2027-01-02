@@ -1,0 +1,14 @@
+{
+ "schema_version": 1,
+ "generated_at": "2027-01-02T07:40:38Z",
+ "days": 7,
+ "firms": [
+  {
+   "name": "Bryn Mawr Trust Advisors",
+   "slug": "bryn-mawr-trust-advisors-285359",
+   "crd": "285359",
+   "verified": true,
+   "stories": 1
+  }
+ ]
+}

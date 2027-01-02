@@ -1,0 +1,64 @@
+{
+ "schema_version": 1,
+ "slug": "towle-110862",
+ "name": "Towle",
+ "legal_name": "Towle",
+ "crd": "110862",
+ "sec_number": "801-16622",
+ "city": "Denver",
+ "state": "CO",
+ "sec_aum_usd": 473654492.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/110862",
+ "stories": [
+  {
+   "cluster_id": 1889,
+   "headline": "Davis & Towle Acquires RW Insurance of Dover",
+   "url": "https://www.insurancejournal.com/news/east/2026/12/22/896693.htm",
+   "category": "Insurance",
+   "last_published": "2026-12-22T06:00:08Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/east/2026/12/22/896693.htm"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1889,
+   "date": "2026-12-22T06:00:08Z",
+   "headline": "Davis & Towle Acquires RW Insurance of Dover",
+   "acquirer": {
+    "name": "Davis & Towle",
+    "slug": "towle-110862",
+    "crd": "110862"
+   },
+   "target": {
+    "name": "RW Insurance of Dover",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Insurance"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/east/2026/12/22/896693.htm"
+    }
+   ],
+   "role": "acquirer"
+  }
+ ]
+}

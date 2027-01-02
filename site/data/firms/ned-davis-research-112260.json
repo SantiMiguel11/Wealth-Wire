@@ -1,0 +1,64 @@
+{
+ "schema_version": 1,
+ "slug": "ned-davis-research-112260",
+ "name": "Ned Davis Research",
+ "legal_name": "Ned Davis Research",
+ "crd": "112260",
+ "sec_number": "801-60241",
+ "city": "Sarasota",
+ "state": "FL",
+ "sec_aum_usd": 2221348.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/112260",
+ "stories": [
+  {
+   "cluster_id": 1749,
+   "headline": "CFRA to Acquire Ned Davis Research",
+   "url": "https://www.prnewswire.com/news-releases/cfra-to-acquire-ned-davis-research-302966643.html",
+   "category": "Wealth Management & RIAs",
+   "last_published": "2026-12-14T15:00:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/cfra-to-acquire-ned-davis-research-302966643.html"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1749,
+   "date": "2026-12-14T15:00:00Z",
+   "headline": "CFRA to Acquire Ned Davis Research",
+   "acquirer": {
+    "name": "CFRA",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Ned Davis Research",
+    "slug": "ned-davis-research-112260",
+    "crd": "112260"
+   },
+   "target_aum_usd": 2221348.0,
+   "target_aum_source": "sec",
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Wealth Management & RIAs"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/cfra-to-acquire-ned-davis-research-302966643.html"
+    }
+   ],
+   "role": "target"
+  }
+ ]
+}

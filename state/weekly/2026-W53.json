@@ -1,0 +1,783 @@
+{
+ "schema_version": 1,
+ "generated_at": "2027-01-02T07:40:36Z",
+ "week": "2026-W53",
+ "start": "2026-12-28",
+ "end": "2027-01-01",
+ "deals": [
+  {
+   "cluster_id": 1955,
+   "date": "2027-01-01T20:00:00Z",
+   "headline": "RxWellness Spine & Health Begins National Expansion With Acquisition of Olympia Chiropractic & Physical Therapy, Adding Four Chicago Clinics",
+   "acquirer": {
+    "name": "Begins National Expansion",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Olympia Chiropractic & Physical Therapy",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Healthcare & Life Sciences"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/rxwellness-spine--health-begins-national-expansion-with-acquisition-of-olympia-chiropractic--physical-therapy-adding-four-chicago-clinics-302975779.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1954,
+   "date": "2026-12-31T21:15:00Z",
+   "headline": "American Water and Essential Utilities Proposed Merger Progresses with Approval from the North Carolina Utilities Commission",
+   "acquirer": {
+    "name": "American Water",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Essential Utilities Proposed",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "merger",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Energy & Utilities"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/american-water-and-essential-utilities-proposed-merger-progresses-with-approval-from-the-north-carolina-utilities-commission-302977135.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1953,
+   "date": "2026-12-31T17:06:26Z",
+   "headline": "Inszone Acquires Arkansas’ Boone-Ritter",
+   "acquirer": {
+    "name": "Inszone",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Arkansas’ Boone-Ritter",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Banking",
+    "Insurance"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/southcentral/2026/12/31/897676.htm"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1952,
+   "date": "2026-12-31T13:04:16Z",
+   "headline": "Patterson-UTI to acquire Ensign's Argentina contract drilling business for $45M",
+   "acquirer": {
+    "name": "Patterson-UTI",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Ensign's Argentina",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": 45000000.0,
+   "industries": [
+    "Other"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4687818-patterson-uti-to-acquire-ensigns-argentina-contract-drilling-business-for-45m?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1951,
+   "date": "2026-12-31T09:00:00Z",
+   "headline": "Blueport Acquisition Ltd and SINGAUTO Inc. Announce Shareholder Approval of Business Combination",
+   "acquirer": {
+    "name": "Blueport Acquisition Ltd",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "SINGAUTO Inc. Announce Shareholder Approval of Business",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "merger",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Other"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/blueport-acquisition-ltd-and-singauto-inc-announce-shareholder-approval-of-business-combination-302976778.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1950,
+   "date": "2026-12-31T05:56:47Z",
+   "headline": "OppFi and BNCCORP call off April merger deal; OppFi pays $1.46M to settle obligations",
+   "acquirer": {
+    "name": "OppFi",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "April",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "merger",
+   "confidence": "high",
+   "note": "",
+   "stage": "terminated",
+   "value_usd": 1460000.0,
+   "industries": [
+    "Other"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4687743-oppfi-and-bnccorp-call-off-april-merger-deal-oppfi-pays-146m-to-settle-obligations?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1948,
+   "date": "2026-12-30T22:45:00Z",
+   "headline": "Luminate Bank to acquire Interlinc Mortgage, Adding a Nationally Recognized Mortgage Lender to Its Growing Platform",
+   "acquirer": {
+    "name": "Luminate Bank",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Interlinc Mortgage",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Banking"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1949,
+   "date": "2026-12-30T21:40:01Z",
+   "headline": "GBX International to acquire Alternative Canning Solutions",
+   "acquirer": {
+    "name": "GBX International",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Alternative Canning Solutions",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Other"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4687716-gbx-international-to-acquire-alternative-canning-solutions?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1944,
+   "date": "2026-12-30T17:00:00Z",
+   "headline": "Valvoline™ Global Operations Completes Acquisition of Luval S.A.",
+   "acquirer": {
+    "name": "Global Operations",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Luval S.A",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "completed",
+   "value_usd": null,
+   "industries": [
+    "Industrials"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/valvoline-global-operations-completes-acquisition-of-luval-sa-302976495.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1945,
+   "date": "2026-12-30T12:41:00Z",
+   "headline": "NESR Completes Majority Acquisition of DyVaR® Water Technology",
+   "acquirer": {
+    "name": "NESR",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Water Technology",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "completed",
+   "value_usd": null,
+   "industries": [
+    "Technology"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/nesr-completes-majority-acquisition-of-dyvar-water-technology-302976365.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1946,
+   "date": "2026-12-30T10:56:29Z",
+   "headline": "NY Auto Reforms, Mapfre-Safety Merger, Poaching Lawsuit: Top East Stories of 2026",
+   "acquirer": {
+    "name": "NY Auto Reforms",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Mapfre-Safety",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "merger",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Banking",
+    "Insurance"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/east/2026/12/30/897443.htm"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1947,
+   "date": "2026-12-30T07:13:21Z",
+   "headline": "Top International Stories of 2026: US-Iran War, Zurich-Beazley Merger, AI",
+   "acquirer": {
+    "name": "Top International Stories of 2026",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Zurich-Beazley",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "merger",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Insurance",
+    "Technology"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/30/897414.htm"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1943,
+   "date": "2026-12-29T17:00:45Z",
+   "headline": "Inszone Acquires Quote Texas Insurance",
+   "acquirer": {
+    "name": "Inszone",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Quote Texas Insurance",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Insurance"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/southcentral/2026/12/29/897349.htm"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1937,
+   "date": "2026-12-29T15:00:00Z",
+   "headline": "Active Thermal Solutions Purchases Key Assets of Thermal Solutions Manufacturing Including its Heavy Duty Division",
+   "acquirer": {
+    "name": "Active Thermal Solutions",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Key Assets of Thermal Solutions Manufacturing Including",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Industrials"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/active-thermal-solutions-purchases-key-assets-of-thermal-solutions-manufacturing-including-its-heavy-duty-division-302975848.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1938,
+   "date": "2026-12-29T14:30:00Z",
+   "headline": "Wand AI Acquires Quantillium to Accelerate Autonomous Financial Intelligence and Expand Its AI Workforce Capabilities",
+   "acquirer": {
+    "name": "Wand AI",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Quantillium",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Technology"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/wand-ai-acquires-quantillium-to-accelerate-autonomous-financial-intelligence-and-expand-its-ai-workforce-capabilities-302975555.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1940,
+   "date": "2026-12-29T14:13:33Z",
+   "headline": "BOS intends to acquire Dangot Computers for ~$3M",
+   "acquirer": {
+    "name": null,
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Dangot Computers",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "low",
+   "note": "acquirer not named in the headline",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Industrials"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4687212-bos-intends-to-acquire-dangot-computers-for-3m?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1939,
+   "date": "2026-12-29T13:45:00Z",
+   "headline": "Great Outdoors Group Announces Commencement of Tender Offer to Acquire Sportsman's Warehouse Holdings, Inc.",
+   "acquirer": {
+    "name": "Great Outdoors Group Announces Commencement of Tender Offer",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Sportsman's Warehouse Holdings",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "bid",
+   "value_usd": null,
+   "industries": [
+    "Other"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/great-outdoors-group-announces-commencement-of-tender-offer-to-acquire-sportsmans-warehouse-holdings-inc-302975530.html"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1941,
+   "date": "2026-12-29T11:48:44Z",
+   "headline": "Surf Air Mobility to buy Tuvoli for up to ~$30.7M",
+   "acquirer": {
+    "name": "Surf Air Mobility",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Tuvoli",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Industrials"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4687139-surf-air-mobility-to-buy-tuvoli-for-up-to-307m?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1935,
+   "date": "2026-12-28T20:30:12Z",
+   "headline": "Merkley bill would tax wealthy to buy Social Security 34 years",
+   "acquirer": {
+    "name": null,
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Social Security 34",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "low",
+   "note": "acquirer not named in the headline",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Wealth Management & RIAs"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Financial Planning",
+     "url": "https://www.financial-planning.com/news/merkley-bill-would-tax-wealthy-to-buy-social-security-34-years"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1934,
+   "date": "2026-12-28T19:34:40Z",
+   "headline": "J&J enhances opthalmology portfolio as it completes $2.2B Ollin acquisition",
+   "acquirer": {
+    "name": null,
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Ollin",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "low",
+   "note": "acquirer not named in the headline",
+   "stage": "completed",
+   "value_usd": null,
+   "industries": [
+    "Other"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Seeking Alpha M&A",
+     "url": "https://seekingalpha.com/news/4687017-johnson-johnson-enhances-opthalmology-portfolio-completes-22b-ollin-acquisition?source=feed_tag_m_a"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1936,
+   "date": "2026-12-28T16:58:42Z",
+   "headline": "Inszone Acquires Michigan’s Domitrovich Insurance",
+   "acquirer": {
+    "name": "Inszone",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Michigan’s Domitrovich Insurance",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Insurance"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/midwest/2026/12/28/897209.htm"
+    }
+   ]
+  },
+  {
+   "cluster_id": 1933,
+   "date": "2026-12-28T13:00:00Z",
+   "headline": "TURPAZ EXPANDS ITS HEALTH, WELLNESS AND LONGEVITY ACTIVITIES WITH THE ACQUISITION OF HERBAL REMEDIES LABORATORIES",
+   "acquirer": {
+    "name": "LONGEVITY ACTIVITIES",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "HERBAL REMEDIES LABORATORIES",
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": null,
+   "target_aum_source": null,
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Healthcare & Life Sciences"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/turpaz-expands-its-health-wellness-and-longevity-activities-with-the-acquisition-of-herbal-remedies-laboratories-302975268.html"
+    }
+   ]
+  }
+ ],
+ "total_disclosed_aum_usd": null,
+ "disclosed_aum_deals": 0,
+ "total_disclosed_value_usd": 46460000.0,
+ "disclosed_value_deals": 2,
+ "industry_counts": [
+  {
+   "industry": "Other",
+   "deals": 6
+  },
+  {
+   "industry": "Insurance",
+   "deals": 5
+  },
+  {
+   "industry": "Industrials",
+   "deals": 4
+  },
+  {
+   "industry": "Banking",
+   "deals": 3
+  },
+  {
+   "industry": "Technology",
+   "deals": 3
+  },
+  {
+   "industry": "Healthcare & Life Sciences",
+   "deals": 2
+  },
+  {
+   "industry": "Energy & Utilities",
+   "deals": 1
+  },
+  {
+   "industry": "Wealth Management & RIAs",
+   "deals": 1
+  }
+ ],
+ "top_acquirers": [
+  {
+   "name": "Inszone",
+   "slug": null,
+   "deals": 3
+  },
+  {
+   "name": "Active Thermal Solutions",
+   "slug": null,
+   "deals": 1
+  },
+  {
+   "name": "American Water",
+   "slug": null,
+   "deals": 1
+  },
+  {
+   "name": "Begins National Expansion",
+   "slug": null,
+   "deals": 1
+  },
+  {
+   "name": "Blueport Acquisition Ltd",
+   "slug": null,
+   "deals": 1
+  }
+ ],
+ "paragraph": null,
+ "ai": false
+}

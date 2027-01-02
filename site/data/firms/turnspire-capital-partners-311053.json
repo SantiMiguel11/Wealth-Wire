@@ -1,0 +1,65 @@
+{
+ "schema_version": 1,
+ "slug": "turnspire-capital-partners-311053",
+ "name": "Turnspire Capital Partners",
+ "legal_name": "Turnspire Capital Partners",
+ "crd": "311053",
+ "sec_number": "801-130775",
+ "city": "New York",
+ "state": "NY",
+ "sec_aum_usd": 508933337.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/311053",
+ "stories": [
+  {
+   "cluster_id": 1748,
+   "headline": "BGL Announces the Acquisition of Middleby Outdoor by Turnspire Capital Partners",
+   "url": "https://www.prnewswire.com/news-releases/bgl-announces-the-acquisition-of-middleby-outdoor-by-turnspire-capital-partners-302966703.html",
+   "category": "Investment Banking",
+   "last_published": "2026-12-14T15:23:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/bgl-announces-the-acquisition-of-middleby-outdoor-by-turnspire-capital-partners-302966703.html"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1748,
+   "date": "2026-12-14T15:23:00Z",
+   "headline": "BGL Announces the Acquisition of Middleby Outdoor by Turnspire Capital Partners",
+   "acquirer": {
+    "name": "BGL",
+    "slug": null,
+    "crd": null
+   },
+   "target": {
+    "name": "Turnspire Capital Partners",
+    "slug": "turnspire-capital-partners-311053",
+    "crd": "311053"
+   },
+   "target_aum_usd": 508933337.0,
+   "target_aum_source": "sec",
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Investment Banking",
+    "Consumer & Retail"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/bgl-announces-the-acquisition-of-middleby-outdoor-by-turnspire-capital-partners-302966703.html"
+    }
+   ],
+   "role": "target"
+  }
+ ]
+}

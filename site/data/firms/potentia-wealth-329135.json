@@ -1,0 +1,64 @@
+{
+ "schema_version": 1,
+ "slug": "potentia-wealth-329135",
+ "name": "Potentia Wealth",
+ "legal_name": "Potentia Ria",
+ "crd": "329135",
+ "sec_number": "801-129366",
+ "city": "San Jose",
+ "state": "CA",
+ "sec_aum_usd": 569095699.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/329135",
+ "stories": [
+  {
+   "cluster_id": 1804,
+   "headline": "Creative Planning Acquires San Jose-Based Potentia Wealth, Expanding Integrated Wealth Management for Bay Area Families",
+   "url": "https://www.prnewswire.com/news-releases/creative-planning-acquires-san-jose-based-potentia-wealth-expanding-integrated-wealth-management-for-bay-area-families-302969394.html",
+   "category": "Wealth Management & RIAs",
+   "last_published": "2026-12-16T14:33:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/creative-planning-acquires-san-jose-based-potentia-wealth-expanding-integrated-wealth-management-for-bay-area-families-302969394.html"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1804,
+   "date": "2026-12-16T14:33:00Z",
+   "headline": "Creative Planning Acquires San Jose-Based Potentia Wealth, Expanding Integrated Wealth Management for Bay Area Families",
+   "acquirer": {
+    "name": "Creative Planning",
+    "slug": "creative-planning-105348",
+    "crd": "105348"
+   },
+   "target": {
+    "name": "San Jose-Based Potentia Wealth",
+    "slug": "potentia-wealth-329135",
+    "crd": "329135"
+   },
+   "target_aum_usd": 569095699.0,
+   "target_aum_source": "sec",
+   "deal_type": "acquisition",
+   "confidence": "high",
+   "note": "",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Wealth Management & RIAs"
+   ],
+   "press_release": true,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/creative-planning-acquires-san-jose-based-potentia-wealth-expanding-integrated-wealth-management-for-bay-area-families-302969394.html"
+    }
+   ],
+   "role": "target"
+  }
+ ]
+}

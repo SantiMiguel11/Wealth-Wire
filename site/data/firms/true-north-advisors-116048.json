@@ -1,0 +1,64 @@
+{
+ "schema_version": 1,
+ "slug": "true-north-advisors-116048",
+ "name": "True North Advisors",
+ "legal_name": "True North Advisors",
+ "crd": "116048",
+ "sec_number": "801-66250",
+ "city": "Dallas",
+ "state": "TX",
+ "sec_aum_usd": 5422653468.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/116048",
+ "stories": [
+  {
+   "cluster_id": 1814,
+   "headline": "RIA moves: True North buys $770M Houston firm; Cyndeo, Sequent hire",
+   "url": "https://www.investmentnews.com/ria-news/ria-moves-true-north-buys-770m-houston-firm-cyndeo-sequent-hire/269516",
+   "category": "Wealth Management & RIAs",
+   "last_published": "2026-12-16T15:03:09Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/ria-news/ria-moves-true-north-buys-770m-houston-firm-cyndeo-sequent-hire/269516"
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "cluster_id": 1814,
+   "date": "2026-12-16T15:03:09Z",
+   "headline": "RIA moves: True North buys $770M Houston firm; Cyndeo, Sequent hire",
+   "acquirer": {
+    "name": "True North",
+    "slug": "true-north-advisors-116048",
+    "crd": "116048"
+   },
+   "target": {
+    "name": null,
+    "slug": null,
+    "crd": null
+   },
+   "target_aum_usd": 770000000.0,
+   "target_aum_source": "headline",
+   "deal_type": "acquisition",
+   "confidence": "low",
+   "note": "target not named in the headline",
+   "stage": "announced",
+   "value_usd": null,
+   "industries": [
+    "Wealth Management & RIAs"
+   ],
+   "press_release": false,
+   "sources": [
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/ria-news/ria-moves-true-north-buys-770m-houston-firm-cyndeo-sequent-hire/269516"
+    }
+   ],
+   "role": "acquirer"
+  }
+ ]
+}

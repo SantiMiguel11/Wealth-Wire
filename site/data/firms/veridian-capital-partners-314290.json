@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "slug": "veridian-capital-partners-314290",
+ "name": "Veridian Capital Partners",
+ "legal_name": "Frederick Financial Consultants",
+ "crd": "314290",
+ "sec_number": "801-121334",
+ "city": "Frederick",
+ "state": "MD",
+ "sec_aum_usd": 551065850.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/314290",
+ "stories": [
+  {
+   "cluster_id": 1824,
+   "headline": "Veridian Healthcare Acquires HealthSmart International",
+   "url": "https://www.prnewswire.com/news-releases/veridian-healthcare-acquires-healthsmart-international-302971023.html",
+   "category": "Healthcare & Life Sciences",
+   "last_published": "2026-12-17T16:49:00Z",
+   "outlet_count": 1,
+   "sources": [
+    {
+     "name": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/veridian-healthcare-acquires-healthsmart-international-302971023.html"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}

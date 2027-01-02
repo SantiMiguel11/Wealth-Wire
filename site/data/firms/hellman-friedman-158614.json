@@ -1,0 +1,34 @@
+{
+ "schema_version": 1,
+ "slug": "hellman-friedman-158614",
+ "name": "Hellman & Friedman",
+ "legal_name": "Hellman & Friedman",
+ "crd": "158614",
+ "sec_number": "801-73341",
+ "city": "San Francisco",
+ "state": "CA",
+ "sec_aum_usd": 110419300000.0,
+ "sec_aum_as_of": "2026-12-01",
+ "iapd_url": "https://adviserinfo.sec.gov/firm/summary/158614",
+ "stories": [
+  {
+   "cluster_id": 1922,
+   "headline": "GTCR Nears Deal to Acquire Applied Systems, Sources Say",
+   "url": "https://www.insurancejournal.com/news/national/2026/12/23/896969.htm",
+   "category": "Insurance",
+   "last_published": "2026-12-23T17:00:47Z",
+   "outlet_count": 2,
+   "sources": [
+    {
+     "name": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/national/2026/12/23/896969.htm"
+    },
+    {
+     "name": "Reinsurance News",
+     "url": "https://www.reinsurancene.ws/applied-systems-to-be-acquired-by-gtcr-as-hellman-friedman-retains-minority-stake/"
+    }
+   ]
+  }
+ ],
+ "deals": []
+}
